@@ -1,5 +1,3 @@
-# Documentation
-
 The following sections provide information on how to use LINQ to Twitter in your applications.
 
 *Note:* The best place to obtain support for LINQ to Twitter is to use [Stack Overflow](http://stackoverflow.com/) with the _linqtotwitter_ or _linq2twitter_ tags.
