@@ -2,7 +2,7 @@ The following sections provide information on how to use LINQ to Twitter in your
 
 *Note:* The best place to obtain support for LINQ to Twitter is to use [Stack Overflow](http://stackoverflow.com/) with the _linqtotwitter_ or _linq2twitter_ tags.
 
-## [LINQ to Twitter FAQ](https://linqtotwitter.codeplex.com/wikipage?title=LINQ%20to%20Twitter%20FAQ&referringTitle=Documentation)
+## [LINQ to Twitter FAQ](https://github.com/JoeMayo/LinqToTwitter/wiki/LINQ-to-Twitter-FAQ)
 
 Frequently asked questions.
 
