@@ -6,7 +6,7 @@ Twitter is a micro-blogging service that allows people to post messages. The max
 ### How Does the Twitter API Work?
 The Twitter API is built using [Representational state transfer](http://en.wikipedia.org/wiki/REST) (REST). Wikipedia defines REST as "a style of software architecture for distributed hypermedia systems", but to simplify it, REST is a Web service protocol built upon Hypertext Transfer Protocol (HTTP). You use the REST Web service by making an HTTP call with a URL and getting text back in JSON format.
 
-This process used to be as simple as typing a URL into a browser, but that has changed. You must now use the OAuth protocol to let the user authorize your application to act on their behalf. In [Securing Your Applications], you can read an overview of how OAuth works with Twitter.
+This process used to be as simple as typing a URL into a browser, but that has changed. You must now use the OAuth protocol to let the user authorize your application to act on their behalf. In [[Securing Your Applications]], you can read an overview of how OAuth works with Twitter.
 
 ### What Does the Twitter API Do for Me?
 
