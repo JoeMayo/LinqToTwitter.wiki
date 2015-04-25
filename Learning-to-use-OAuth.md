@@ -2,7 +2,7 @@
 
 The links on this page lead to instructions on how to use OAuth with LINQ to Twitter.  Introduction to OAuth and Configuring OAuth help you get started.  Other pages are technology specific examples of how you can use OAuth with LINQ to Twitter.
 
-#### [[Introducing to OAuth]]
+#### [[Introduction to OAuth]]
 
 What is OAuth and how does it help you?
 
