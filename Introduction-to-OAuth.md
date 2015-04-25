@@ -1,4 +1,4 @@
-#### Introducing to OAuth
+#### Introduction to OAuth
 
 _OAuth_ is a security protocol that allows applications to act on your behalf without requiring you to give out your password to every application. This defintion is a generalization and simplification of what OAuth truly is, so this discussion will expand on what OAuth is and it's mechanics. I'll start with an example and explain why OAuth is important and what problem it solves. The real-life example I'll use is from the [C# Station Web site](http://www.csharp-station.com/), which uses OAuth to enable visitors to tweet their success upon completing the C# Tutorial. With this example in mind, you'll learn the communications flow and security information exchanged between C# Station and Twitter, allowing C# Station to post a tweet on the user's behalf. Then, I'll follow-up with a summary, reinforcement of the importance of OAuth, and references on where you can go next to continue your journey in making OAuth work for you.
 
