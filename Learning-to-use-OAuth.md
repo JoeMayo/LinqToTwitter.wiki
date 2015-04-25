@@ -41,3 +41,7 @@ This section demonstrates how to use XAuth.
 #### [[Single User Authorization]]
 
 This section discusses how to implement single user authorization.
+
+#### [[Application-Only Authorization]]
+
+Explains how to perform application only authorization.
