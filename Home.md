@@ -10,7 +10,7 @@ Frequently asked questions.
 
 Some introductory information on programming Twitter.
 
-## [Making API Calls](https://linqtotwitter.codeplex.com/wikipage?title=Making%20API%20Calls&referringTitle=Documentation)
+## [[Making API Calls]]
 
 This is the main API section, where the technical descriptions of objects, methods, and other features of LINQ to Twitter are covered.
 
