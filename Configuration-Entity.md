@@ -10,7 +10,7 @@ The configuration entity contains properties about help configuration informatio
 | MaxMediaPerUpload | Max number of items that can be uploaded at one time | int | no |
 | NonUserNamePaths | Twitter slugs that are not usernames | List of string | no |
 | PhotoSizeLimit | Max photo size | int | no |
-| PhotoSizes | Sizing allowances/behaviors for each type of photo | List of [PhotoSize|PhotoSize Entity] | no |
+| PhotoSizes | Sizing allowances/behaviors for each type of photo | List of [[PhotoSize|PhotoSize Entity]] | no |
 | ShortUrlLength | Length of a t.co short URL | int | no |
 | ShortUrlLengthHttps | Length of an HTTPS t.co short URL | int | no |
 
