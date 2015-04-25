@@ -10,4 +10,4 @@ The contributor entity contains properties about contributors. The input column 
 | IDString | Contributor ID as string | string | no |
 | ScreenName | Screen name | string | no |
 
-*Twitter API:* [url:contributors|https://dev.twitter.com/docs/platform-objects/tweets#obj-contributors]
+*Twitter API:* [contributors](https://dev.twitter.com/docs/platform-objects/tweets#obj-contributors)
