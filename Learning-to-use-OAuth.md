@@ -14,6 +14,10 @@ Configuring OAuth with LINQ to Twitter.
 
 You'll learn how to use OAuth with Console, WinForms, and WPF apps.
 
+#### [[Implementing PIN Authorization for Console Applications]]
+
+Shows you how to use PIN Authorization.
+
 #### [[Implementing OAuth for ASP.NET Web Forms]]
 
 This will show how to use OAuth with classic Web Forms.
