@@ -1,4 +1,4 @@
-!!! Stream User Messages
+### Stream User Messages
 Return a single user's messages as a stream.
 
 *Type:* UserStreamType.User
