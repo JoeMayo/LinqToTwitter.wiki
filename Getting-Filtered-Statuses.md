@@ -15,7 +15,7 @@ Return statuses matching given filters.
 | StallWarnings | Whether stall warnings should be delivered | bool | no |
 *Note:* At least one filter (Follow, Locations, or Track) must be specified.
 
-*Return Type:* JSON string. Note: [ azyobuzin](http://www.codeplex.com/site/users/view/azyobuzin) has created [ UserStreamsParser for LinqToTwitter](http://userstreamex.codeplex.com/)
+*Return Type:* JSON string.
 
 ##### v3.0 Example:
 
