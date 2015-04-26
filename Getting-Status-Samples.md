@@ -1,4 +1,4 @@
-!!! Getting Status Samples
+### Getting Status Samples
 Return status samples.
 
 *Type:* StreamingType.Sample
