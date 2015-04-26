@@ -38,4 +38,4 @@ Note: userID or screenName must be provided.
             Console.WriteLine("Spammer \"{0}\" is so gone! ... and don't come back! :)", spammer.Name);
 ```
 
-*Twitter API:* [report spam](https://dev.twitter.com/docs/api/1/post/report_spam
+*Twitter API:* [report spam](https://dev.twitter.com/docs/api/1/post/report_spam)
