@@ -19,7 +19,7 @@ The status entity contains properties about tweets. The input column designates 
 | ID | Tweet ID | string | yes |
 | IncludeContributorDetails | Include more than just contributor ID | bool | no |
 | InReplyToScreenName | Screen name of user being replied to | string | no |
-| InReplyToStatusID | ID of status being replied to | string | yes |
+| InReplyToStatusID | ID of status being replied to | string | no |
 | InReplyToUserID | ID of user being replied to | string | no |
 | MaxID | Return tweets earlier than or equal to this ID | ulong | yes |
 | Page | Page to retrieve | int | yes |
