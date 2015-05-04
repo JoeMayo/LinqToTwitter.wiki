@@ -20,32 +20,34 @@ public async Task<Media> UploadMediaAsync(
 ##### Example:
 
 ```c#
-        public async Task<Media> UploadMediaAsync(
-            byte[] media, CancellationToken cancelToken = default(CancellationToken))
+        static async Task UploadMultipleImagesAsync(TwitterContext twitterCtx)
         {
-            if (media == null || media.Length == 0)
-                throw new ArgumentNullException("image", "You must provide a byte[] of image data.");
+            string status = 
+                "Testing multi-image tweet #Linq2Twitter £ " + 
+                DateTime.Now.ToString(CultureInfo.InvariantCulture);
 
-            string updateUrl = UploadUrl + "media/upload.json";
-            string imageType = "application/octet-stream";
-            string name = "media";
-            string randomUnusedFileName = new Random().Next(100, 999).ToString();
+            var imageUploadTasks = 
+                new List<Task<Media>> 
+                {
+                    twitterCtx.UploadMediaAsync(
+                        File.ReadAllBytes(@"..\..\images\200xColor_2.png")),
+                    twitterCtx.UploadMediaAsync(
+                        File.ReadAllBytes(@"..\..\images\WP_000003.jpg")),
+                    twitterCtx.UploadMediaAsync(
+                        File.ReadAllBytes(@"..\..\images\13903749474_86bd1290de_o.jpg")),
+                };
 
-            var reqProc = new StatusRequestProcessor<Status>();
+            await Task.WhenAll(imageUploadTasks);
 
-            RawResult =
-                await TwitterExecutor.PostMediaAsync(
-                    updateUrl,
-                    new Dictionary<string, string>(),
-                    media,
-                    name,
-                    randomUnusedFileName,
-                    imageType,
-                    cancelToken)
-                    .ConfigureAwait(false);
+            var mediaIds =
+                (from tsk in imageUploadTasks
+                 select tsk.Result.MediaID)
+                .ToList();
 
-            Status status = reqProc.ProcessActionResult(RawResult, StatusAction.MediaUpload);
-            return status.Media;
+            Status tweet = await twitterCtx.TweetAsync(status, mediaIds);
+
+            if (tweet != null)
+                Console.WriteLine("Tweet sent: " + tweet.Text);
         }
 ```
 ##### Additional Information:
