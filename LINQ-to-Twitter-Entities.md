@@ -68,6 +68,14 @@ The list entity contains properties about lists
 
 The location entity contains properties about locations
 
+### [[Media Entity]]
+
+Details on an uploaded image
+
+### [[MediaImage Entity]]
+
+Physical aspects of an image
+
 ### [[Mute Entity]]
 
 Supports Muting Users
