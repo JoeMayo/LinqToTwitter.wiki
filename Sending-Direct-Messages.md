@@ -1,41 +1,55 @@
-#### Get Blocked IDs
+#### Sending Direct Messages
 
-Get a list of IDs of the people a user is blocking
+Send a direct message.
 
-*Entity:* [[Blocks|Blocks Entity]]
-*Type:* BlockingType.Ids
+##### Signature:
+
+```C#
+public async Task<DirectMessage> NewDirectMessageAsync(
+    string screenName, string text)
+public async Task<DirectMessage> NewDirectMessageAsync(
+    ulong userID, string text)
+```
 
 ##### Parameters/Filters:
+
 | Name | Purpose | Type | Required |
 |------|---------|------|----------|
-| Cursor | Separates results into pages | ulong | no |
+| screenName | Screen name of user to send DM to | string | yes |
+| text | Text of message to send | string | yes |
+| userID | ID of user to send DM to | ulong | yes |
 
-##### v3.0 Example:
+*Return Type:* [DirectMessage|DirectMessage Entity]
 
-```c#
-            var result =
-                await
-                (from blockItem in twitterCtx.Blocks
-                 where blockItem.Type == BlockingType.Ids
-                 select blockItem)
-                .SingleOrDefaultAsync();
+##### v 3.0 Example:
 
-            if (result != null && result.IDs != null)
-                result.IDs.ForEach(block => Console.WriteLine("ID: {0}", block)); 
+```C#
+            var message = await twitterCtx.NewDirectMessageAsync(
+                "Linq2Tweeter", "Direct Message Test - " + DateTime.Now + "!'");
+
+            if (message != null)
+                Console.WriteLine(
+                    "Recipient: {0}, Message: {1}, Date: {2}",
+                    message.RecipientScreenName,
+                    message.Text,
+                    message.CreatedAt);
 ```
 
 ##### v2.1 Example:
 
-```c#
-            var result =
-                (from blockItem in twitterCtx.Blocks
-                 where blockItem.Type == BlockingType.Ids
-                 select blockItem)
-                 .SingleOrDefault();
+```C#
+var message = twitterCtx.NewDirectMessage("16761255", "Direct Message Test - " 
+                                          + DateTime.Now);
 
-            result.IDs.ForEach(block => Console.WriteLine("ID: {0}", block));
+if (message != null)
+{
+    Console.WriteLine(
+        "Recipient: {0}, Message: {1}, Date: {2}",
+        message.RecipientScreenName,
+        message.Text,
+        message.CreatedAt);
+}
 ```
 
-Note: Get a single Blocks object and query the IDs collection.
+*Twitter API:* [direct_messages/new](https://dev.twitter.com/docs/api/1.1/post/direct_messages/new)
 
-*Twitter API:* [blocks/ids](https://dev.twitter.com/docs/api/1.1/get/blocks/ids)
