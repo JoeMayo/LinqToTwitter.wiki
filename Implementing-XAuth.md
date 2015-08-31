@@ -23,7 +23,7 @@ The example above instantiates a XAuthCredentials, which is an implementation of
 Next, you'll need to authorize the user.  This allows LINQ to Twitter to get the OAuthToken and AccessToken for this user:
 
 ```c#
-            auth.Authorize();
+            Task authTask = auth.AuthorizeAsync();
 ```
 After Authorize returns, you can read OAuthToken and AccessToken and store them in the database for this user.  On subsequent LINQ to Twitter queries on behalf of this same user, you can retrieve OAuthToken and AccessToken from your database and populate Credentials with all four tokens.  By loading all four tokens, LINQ to Twitter will not redirect the user for authorization and you can simply perform queries on behalf of that user.
 
