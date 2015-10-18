@@ -7,7 +7,10 @@ Set an image for user's profile background.
 ```c#
 public async Task<User> UpdateAccountBackgroundImageAsync(
     byte[] image, string fileName, string imageType, 
-    bool tile, bool use, bool skipStatus)
+    bool tile, bool includeEntities, bool skipStatus)
+public async Task<User> UpdateAccountBackgroundImageAsync(
+    ulong mediaID, string fileName, string imageType, 
+    bool tile, bool includeEntities, bool skipStatus)
 public async Task<User> UpdateAccountBackgroundImageAsync(
     byte[] image, string fileName, string imageType, 
     bool tile, bool use, bool includeEntities, bool skipStatus)
@@ -19,11 +22,13 @@ public async Task<User> UpdateAccountBackgroundImageAsync(
 |------|---------|------|----------|
 | fileName | Image file name | string | no |
 | image | Base64-encoded image | byte[] | yes |
+| mediaID | ID of uploaded image | ulong | yes |
 | imageType | Image file type | string | no |
 | includeEntities | Include Twitter entities | bool | no |
 | tile | Tile image | bool | no |
-| use | Image use | bool | no |
 | skipStatus | Exclude status information | bool | no |
+
+Note: Either _image_ or _mediaID_ are required, but not both.
 
 *Return Type:* [[User|User Entity]]
 
