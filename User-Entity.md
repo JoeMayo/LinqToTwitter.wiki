@@ -15,6 +15,7 @@ The user entity contains properties about user information. The input column des
 | DefaultProfile | User's profile has not been configured | bool | no |
 | DefaultProfileImage | Whether it is default placeholder image | bool | no |
 | Description | User description | string | no |
+| Email | Email address | string | no |
 | FavoritesCount | Number of favorites | int | no |
 | FollowersCount | Number of followers | int | no |
 | Following | Whether authenticated user is following this user | bool | no |
