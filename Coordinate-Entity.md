@@ -9,5 +9,6 @@ The coordinate entity contains properties about coordinate information. The inpu
 | Latitude | Coordinate latitude | double | no |
 | Longitude | Coordinate longitude | double | no |
 | Type | Coordinate type | string | no |
+| IsLocationAvailable | Indicates whether tweet has a valid coordinate | bool | no |
 
 *Twitter API:* [coordinates](https://dev.twitter.com/docs/platform-objects/tweets#obj-coordinates)
