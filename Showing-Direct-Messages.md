@@ -10,6 +10,7 @@ Show direct message information.
 | Name | Purpose | Type | Required |
 |------|---------|------|----------|
 | ID | Direct message ID | ulong | yes |
+| FullText | Include DMs longer than 140 characters | bool | false |
 
 ##### v3.0 Example:
 
