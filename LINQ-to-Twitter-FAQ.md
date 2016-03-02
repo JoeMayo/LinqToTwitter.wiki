@@ -147,6 +147,6 @@ Note: Along the way, you're likely to encounter HTTP 401 Unauthorized errors and
 
 ### 13. How do I do X, Y, or Z?
 
-LINQ to Twitter has documentation available. You can find it by clicking the Documentation tab at the top of the page. There are also demos in the downloadable source code that you can find by clicking the Source Code tab at the top of the page. You can download the source code, which has demos of each type of API call. It's usually helpful to get the demos running, including OAuth, to make sure you have your account, authorization, and credentials set up properly.
+LINQ to Twitter has documentation available. You can find it by clicking the Documentation tab at the top of the page. There are also demos in the source code. It's usually helpful to get the demos running, including OAuth, to make sure you have your account, authorization, and credentials set up properly.
 
 
