@@ -9,6 +9,7 @@ Check to see that a user's credentials are okay.
 
 | Name | Purpose | Type | Required |
 |------|---------|------|----------|
+| IncludeEmail | Includes email address in User entity for VerifyCredentials query (requires Twitter approval) | bool | no |
 | IncludeEntities | Include Twitter entities | bool | no |
 | SkipStatus | Exclude status information | bool | no |
 
