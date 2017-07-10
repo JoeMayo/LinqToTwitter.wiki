@@ -68,7 +68,7 @@ The _ScreenName_ and _UserID_ properties are input only, allowing you to see the
 
 * For v2.1.x, use the _Identifier_ property, which has the _ScreenName_ and _UserID_ returned from Twitter.
 
-* For v3.0.x, use the ScreenNameResponse and UserIDResponse properties.
+* For v3.0.x and later, use the ScreenNameResponse and UserIDResponse properties.
 
 A bit of background: Anything used as an input parameter is also looked at in the query response, so if a user omits the parameter in a query but the twitter response contains a value, it was being filtered out of the results. To fix this, I adopted a convention where any return parameters also match input parameters would have a 'Response' suffix. e.g. ScreenName (input) and ScreenNameResponse (output). To find which values are input, the docs for each API call contain the input/filter parameters.
 
