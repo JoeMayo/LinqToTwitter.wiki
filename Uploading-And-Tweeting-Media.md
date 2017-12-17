@@ -71,8 +71,9 @@ public virtual async Task<Media> UploadMediaAsync(
                 "Testing video upload tweet #Linq2Twitter £ " +
                 DateTime.Now.ToString(CultureInfo.InvariantCulture);
 
-            var media = await twitterCtx.UploadMediaAsync(
-                File.ReadAllBytes(@"..\..\images\SampleVideo.mp4"), "video/mp4");
+            Media media = await twitterCtx.UploadMediaAsync(
+                File.ReadAllBytes(@"..\..\images\LinqToTwitterDocs.mp4")
+                , "video/mp4", "tweet_video");
 
             Status tweet = await twitterCtx.TweetAsync(status, new ulong[] { media.MediaID });
 
