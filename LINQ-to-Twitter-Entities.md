@@ -40,6 +40,10 @@ The cursors entity contains properties about cursors
 
 The direct message entity contains properties about direct messages
 
+### [[DirectMessageEvents Entity]]
+
+The direct message events entity contains properties about direct message events
+
 ### [[Favorites Entity]]
 
 The favorites entity contains properties about favorites
