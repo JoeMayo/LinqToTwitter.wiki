@@ -21,3 +21,15 @@ Gets the latest 20 direct messages sent to a user
 #### [[Showing Direct Messages]]
 
 Show direct message information.
+
+#### [[Showing Direct Message Events]]
+
+Show direct message event information.
+
+#### [[Listing Direct Message Events]]
+
+List direct message event information.
+
+#### [[Sending Direct Message Events]]
+
+Send a new direct message event.
