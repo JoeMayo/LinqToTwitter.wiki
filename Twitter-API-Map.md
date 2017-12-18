@@ -49,6 +49,15 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | [direct_messages/destroy](https://dev.twitter.com/docs/api/1.1/post/direct_messages/destroy) | [DestroyDirectMessage](https://linqtotwitter.codeplex.com/wikipage?title=Destroying Direct Messages) |
 | [direct_messages/new](https://dev.twitter.com/docs/api/1.1/post/direct_messages/new) | [NewDirectMessage](https://linqtotwitter.codeplex.com/wikipage?title=Sending Direct Messages) |
 
+
+##### Direct Message Events
+
+| Twitter API | LINQ to Twitter |
+|-------------|-----------------|
+| [direct_messages/events/show](https://developer.twitter.com/en/docs/direct-messages/sending-and-receiving/api-reference/get-event) | [[Showing Direct Message Events]] |
+| [direct_messages/events/list](https://developer.twitter.com/en/docs/direct-messages/sending-and-receiving/api-reference/list-events) | [[Listing Direct Message Events]] |
+| [direct_messages/events/new](https://developer.twitter.com/en/docs/direct-messages/sending-and-receiving/api-reference/new-event) | [[Sending Direct Message Events ]] |
+
 ##### Friends & Followers
 
 | Twitter API | LINQ to Twitter |
