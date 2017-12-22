@@ -42,4 +42,4 @@ Get locations where trends are occurring.
                     loc.Name, loc.Country, loc.WoeID));
 ```
 
-*Twitter API:* [trends/available](https://dev.twitter.com/docs/api/1.1/get/trends/available)
+*Twitter API:* [trends/available](https://developer.twitter.com/en/docs/trends/locations-with-trending-topics/api-reference/get-trends-available)
