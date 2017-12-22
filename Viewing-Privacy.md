@@ -23,4 +23,4 @@ None
                 Console.WriteLine(helpResult.Policies);
 ```
 
-*Twitter API:* [help/privacy](https://dev.twitter.com/docs/api/1.1/get/help/privacy)
+*Twitter API:* [help/privacy](https://developer.twitter.com/en/docs/developer-utilities/privacy-policy/api-reference/get-help-privacy)
