@@ -31,4 +31,4 @@ public async Task<User> UnMuteAsync(
             Console.WriteLine("You un-muted {0}", unmutedUser.ScreenNameResponse);
 ```
 
-*Twitter API:* [mutes/users/destroy](https://dev.twitter.com/rest/reference/post/mutes/users/destroy)
+*Twitter API:* [mutes/users/destroy](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/post-mutes-users-destroy)
