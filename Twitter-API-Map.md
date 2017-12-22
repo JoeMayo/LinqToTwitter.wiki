@@ -37,6 +37,14 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | [direct_messages/events/list](https://developer.twitter.com/en/docs/direct-messages/sending-and-receiving/api-reference/list-events) | [[Listing Direct Message Events]] |
 | [direct_messages/events/new](https://developer.twitter.com/en/docs/direct-messages/sending-and-receiving/api-reference/new-event) | [[Sending Direct Message Events ]] |
 
+##### Favorites
+
+| Twitter API | LINQ to Twitter |
+|-------------|-----------------|
+| [favorites/list](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-favorites-create) | [[Getting a List of Favorites]] |
+| [favorites/destroy](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-favorites-destroy) | [[Destroying a Favorite]] |
+| [favorites/create](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-favorites-create) | [[Creating a Favorite]] |
+
 ##### Friends & Followers
 
 | Twitter API | LINQ to Twitter |
@@ -54,46 +62,15 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | [friends/list](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-friends-list) | [[Showing Friends]] |
 | [followers/list](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-followers-list) | [[Showing Followers]] |
 
-##### Users
+##### Help
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [account/settings](https://dev.twitter.com/docs/api/1.1/get/account/settings) | [AccountType.Settings](https://linqtotwitter.codeplex.com/wikipage?title=Showing Account Settings) |
-| [account/verify_credentials](https://dev.twitter.com/docs/api/1.1/get/account/verify_credentials) | [AccountType.VerifyCredentials](https://linqtotwitter.codeplex.com/wikipage?title=Verifying Credentials) |
-| [account/settings](https://dev.twitter.com/docs/api/1.1/post/account/settings) | [UpdateAccountSettings](https://linqtotwitter.codeplex.com/wikipage?title=Updating Account Settings) |
-| [account/update_delivery_device](https://dev.twitter.com/docs/api/1.1/post/account/update_delivery_device) | [UpdateDeliveryDevice](https://linqtotwitter.codeplex.com/wikipage?title=Updating a Delivery Device) |
-| [account/update_profile](https://dev.twitter.com/docs/api/1.1/post/account/update_profile) | [UpdateAccountProfile](https://linqtotwitter.codeplex.com/wikipage?title=Updating Profile Information) |
-| [account/update_profile_background_image](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_background_image) | [UpdateAccountBackgroundImage](https://linqtotwitter.codeplex.com/wikipage?title=Updating a Profile Background Image) |
-| [account/update_profile_colors](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_colors) | [UpdateAccountColors](https://linqtotwitter.codeplex.com/wikipage?title=Updating Profile Colors) |
-| [account/update_profile_image](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_image) | [UpdateAccountImage](https://linqtotwitter.codeplex.com/wikipage?title=Updating a Profile Image) |
-| [blocks/list](https://dev.twitter.com/docs/api/1.1/get/blocks/list) | [BlockingType.List](https://linqtotwitter.codeplex.com/wikipage?title=Listing Blocked Users) |
-| [blocks/ids](https://dev.twitter.com/docs/api/1.1/get/blocks/ids) | [BlockingType.Ids](https://linqtotwitter.codeplex.com/wikipage?title=Get Blocked IDs) |
-| [blocks/create](https://dev.twitter.com/docs/api/1.1/post/blocks/create) | [CreateBlock](https://linqtotwitter.codeplex.com/wikipage?title=Blocking a User) |
-| [blocks/destroy](https://dev.twitter.com/docs/api/1.1/post/blocks/destroy) | [DestroyBlock](https://linqtotwitter.codeplex.com/wikipage?title=Unblocking a User) |
-| [users/lookup](https://dev.twitter.com/docs/api/1.1/get/users/lookup) | [UserType.Lookup](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Details) |
-| [users/show](https://dev.twitter.com/docs/api/1.1/get/users/show) | [UserType.Show](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Info) |
-| [users/search](https://dev.twitter.com/docs/api/1.1/get/users/search) | [UserType.Search](https://linqtotwitter.codeplex.com/wikipage?title=Searching for Users) |
-| [users/contributees](https://dev.twitter.com/docs/api/1.1/get/users/contributees) | [UserType.Contributees](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Contributees) |
-| [users/contributors](https://dev.twitter.com/docs/api/1.1/get/users/contributors) | [UserType.Contributors](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Contributors) |
-| [account/remove_profile_banner](https://dev.twitter.com/docs/api/1.1/post/account/remove_profile_banner) | [RemoveProfileBanner](https://linqtotwitter.codeplex.com/wikipage?title=Removing the Profile Banner) |
-| [account/update_profile_banner](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_banner) | [UpdateProfileBanner](https://linqtotwitter.codeplex.com/wikipage?title=Updating the Profile Banner) |
-| [users/profile_banner](https://dev.twitter.com/docs/api/1.1/get/users/profile_banner) | [UserType.BannerSizes](https://linqtotwitter.codeplex.com/wikipage?title=Querying Profile Banner Sizes) |
-
-##### Suggested Users
-
-| Twitter API | LINQ to Twitter |
-|-------------|-----------------|
-| [users/suggestions/:slug](https://dev.twitter.com/docs/api/1.1/get/users/suggestions/%3Aslug) | [UserType.Category](https://linqtotwitter.codeplex.com/wikipage?title=Querying Suggested Users in a Category) |
-| [users/suggestions](https://dev.twitter.com/docs/api/1.1/get/users/suggestions) | [UserType.Categories](https://linqtotwitter.codeplex.com/wikipage?title=Querying Suggested User Category) |
-| [users/suggestions/:slug/members](https://dev.twitter.com/docs/api/1.1/get/users/suggestions/%3Aslug/members) | [UserType.CategoryStatus](https://linqtotwitter.codeplex.com/wikipage?title=Getting User Statuses in a Category) |
-
-##### Favorites
-
-| Twitter API | LINQ to Twitter |
-|-------------|-----------------|
-| [favorites/list](https://dev.twitter.com/docs/api/1.1/get/favorites/list) | [FavoritesType.Favorites](https://linqtotwitter.codeplex.com/wikipage?title=Getting a List of Favorites) |
-| [favorites/destroy](https://dev.twitter.com/docs/api/1.1/post/favorites/destroy) | [DestroyFavorite](https://linqtotwitter.codeplex.com/wikipage?title=Destroying a Favorite) |
-| [favorites/create](https://dev.twitter.com/docs/api/1.1/post/favorites/create) | [CreateFavorite](https://linqtotwitter.codeplex.com/wikipage?title=Creating a Favorite) |
+| [help/configuration](https://dev.twitter.com/docs/api/1.1/get/help/configuration) | [HelpType.Configuration](https://linqtotwitter.codeplex.com/wikipage?title=Getting Configuration Information) |
+| [help/languages](https://dev.twitter.com/docs/api/1.1/get/help/languages) | [HelpType.Languages](https://linqtotwitter.codeplex.com/wikipage?title=Retrieving Languages) |
+| [help/privacy](https://dev.twitter.com/docs/api/1.1/get/help/privacy) | [HelpType.Privacy](https://linqtotwitter.codeplex.com/wikipage?title=Viewing%20Privacy) |
+| [help/tos](https://dev.twitter.com/docs/api/1.1/get/help/tos) | [HelpType.Tos](https://linqtotwitter.codeplex.com/wikipage?title=Viewing%20TOS) |
+| [application/rate_limit_status](https://dev.twitter.com/docs/api/1.1/get/application/rate_limit_status) | [HelpType.RateLimits](https://linqtotwitter.codeplex.com/wikipage?title=Getting Rate Limits) |
 
 ##### Lists
 
@@ -126,15 +103,6 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | [media/upload](https://developer.twitter.com/en/docs/media/upload-media/api-reference) | [[Uploading Images and Video]] |
 | [media/metadata/create](https://developer.twitter.com/en/docs/media/upload-media/api-reference/post-media-metadata-create) | [[Adding Alt Text]] |
 
-##### Saved Searches
-
-| Twitter API | LINQ to Twitter |
-|-------------|-----------------|
-| [saved_searches/list](https://dev.twitter.com/docs/api/1.1/get/saved_searches/list) | [SavedSearchType.Searches](https://linqtotwitter.codeplex.com/wikipage?title=Getting a List of Saved Searches) |
-| [saved_searches/show/:id](https://dev.twitter.com/docs/api/1.1/get/saved_searches/show/%3Aid) | [SavedSearchType.Show](https://linqtotwitter.codeplex.com/wikipage?title=Getting Info on a Saved Search) |
-| [saved_searches/create](https://dev.twitter.com/docs/api/1.1/post/saved_searches/create) | [CreateSavedSearch](https://linqtotwitter.codeplex.com/wikipage?title=Creating a Saved Search) |
-| [saved_searches/destroy/:id](https://dev.twitter.com/docs/api/1.1/post/saved_searches/destroy/%3Aid) | [DestroySavedSearch](https://linqtotwitter.codeplex.com/wikipage?title=Destroying a Saved Search) |
-
 ##### Places & Geo
 
 | Twitter API | LINQ to Twitter |
@@ -144,29 +112,20 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | [geo/search](https://dev.twitter.com/docs/api/1.1/get/geo/search) | [GeoType.Search](https://linqtotwitter.codeplex.com/wikipage?title=Searching for Places) |
 | [geo/similar_places](https://dev.twitter.com/docs/api/1.1/get/geo/similar_places) | [GeoType.SimilarPlaces](https://linqtotwitter.codeplex.com/wikipage?title=Querying Similar Places) |
 
-##### Trends
+##### Saved Searches
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [trends/place](https://developer.twitter.com/en/docs/trends/trends-for-location/api-reference/get-trends-place) | [[Getting Trend Locations]] |
-| [trends/available](https://developer.twitter.com/en/docs/trends/locations-with-trending-topics/api-reference/get-trends-available) | [[Retrieving Available Trend Locations]] |
-| [trends/closest](https://developer.twitter.com/en/docs/trends/locations-with-trending-topics/api-reference/get-trends-closest) | [[Getting Closest Trends]] |
+| [saved_searches/list](https://dev.twitter.com/docs/api/1.1/get/saved_searches/list) | [SavedSearchType.Searches](https://linqtotwitter.codeplex.com/wikipage?title=Getting a List of Saved Searches) |
+| [saved_searches/show/:id](https://dev.twitter.com/docs/api/1.1/get/saved_searches/show/%3Aid) | [SavedSearchType.Show](https://linqtotwitter.codeplex.com/wikipage?title=Getting Info on a Saved Search) |
+| [saved_searches/create](https://dev.twitter.com/docs/api/1.1/post/saved_searches/create) | [CreateSavedSearch](https://linqtotwitter.codeplex.com/wikipage?title=Creating a Saved Search) |
+| [saved_searches/destroy/:id](https://dev.twitter.com/docs/api/1.1/post/saved_searches/destroy/%3Aid) | [DestroySavedSearch](https://linqtotwitter.codeplex.com/wikipage?title=Destroying a Saved Search) |
 
 ##### Spam Reporting
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
 | [users/report_spam](https://dev.twitter.com/docs/api/1.1/post/users/report_spam) | [ReportSpam](https://linqtotwitter.codeplex.com/wikipage?title=Sending a Spam Notification) |
-
-##### Help
-
-| Twitter API | LINQ to Twitter |
-|-------------|-----------------|
-| [help/configuration](https://dev.twitter.com/docs/api/1.1/get/help/configuration) | [HelpType.Configuration](https://linqtotwitter.codeplex.com/wikipage?title=Getting Configuration Information) |
-| [help/languages](https://dev.twitter.com/docs/api/1.1/get/help/languages) | [HelpType.Languages](https://linqtotwitter.codeplex.com/wikipage?title=Retrieving Languages) |
-| [help/privacy](https://dev.twitter.com/docs/api/1.1/get/help/privacy) | [HelpType.Privacy](https://linqtotwitter.codeplex.com/wikipage?title=Viewing%20Privacy) |
-| [help/tos](https://dev.twitter.com/docs/api/1.1/get/help/tos) | [HelpType.Tos](https://linqtotwitter.codeplex.com/wikipage?title=Viewing%20TOS) |
-| [application/rate_limit_status](https://dev.twitter.com/docs/api/1.1/get/application/rate_limit_status) | [HelpType.RateLimits](https://linqtotwitter.codeplex.com/wikipage?title=Getting Rate Limits) |
 
 ##### Mutes
 
@@ -184,5 +143,46 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | [statuses/filter](https://dev.twitter.com/docs/api/1.1/get/statuses/filter) | [StreamingType.Filter](https://linqtotwitter.codeplex.com/wikipage?title=Getting Filtered Statuses) |
 | [statuses/sample](https://dev.twitter.com/docs/api/1.1/get/statuses/sample) | [StreamingType.Sample](https://linqtotwitter.codeplex.com/wikipage?title=Getting Status Samples) |
 | [statuses/firehose](https://dev.twitter.com/docs/api/1.1/get/statuses/firehose) | [StreamingType.Firehose](https://linqtotwitter.codeplex.com/wikipage?title=Getting Public Statuses) |
+
+##### Suggested Users
+
+| Twitter API | LINQ to Twitter |
+|-------------|-----------------|
+| [users/suggestions/:slug](https://dev.twitter.com/docs/api/1.1/get/users/suggestions/%3Aslug) | [UserType.Category](https://linqtotwitter.codeplex.com/wikipage?title=Querying Suggested Users in a Category) |
+| [users/suggestions](https://dev.twitter.com/docs/api/1.1/get/users/suggestions) | [UserType.Categories](https://linqtotwitter.codeplex.com/wikipage?title=Querying Suggested User Category) |
+| [users/suggestions/:slug/members](https://dev.twitter.com/docs/api/1.1/get/users/suggestions/%3Aslug/members) | [UserType.CategoryStatus](https://linqtotwitter.codeplex.com/wikipage?title=Getting User Statuses in a Category) |
+
+##### Trends
+
+| Twitter API | LINQ to Twitter |
+|-------------|-----------------|
+| [trends/place](https://developer.twitter.com/en/docs/trends/trends-for-location/api-reference/get-trends-place) | [[Getting Trend Locations]] |
+| [trends/available](https://developer.twitter.com/en/docs/trends/locations-with-trending-topics/api-reference/get-trends-available) | [[Retrieving Available Trend Locations]] |
+| [trends/closest](https://developer.twitter.com/en/docs/trends/locations-with-trending-topics/api-reference/get-trends-closest) | [[Getting Closest Trends]] |
+
+##### Users
+
+| Twitter API | LINQ to Twitter |
+|-------------|-----------------|
+| [account/settings](https://dev.twitter.com/docs/api/1.1/get/account/settings) | [AccountType.Settings](https://linqtotwitter.codeplex.com/wikipage?title=Showing Account Settings) |
+| [account/verify_credentials](https://dev.twitter.com/docs/api/1.1/get/account/verify_credentials) | [AccountType.VerifyCredentials](https://linqtotwitter.codeplex.com/wikipage?title=Verifying Credentials) |
+| [account/settings](https://dev.twitter.com/docs/api/1.1/post/account/settings) | [UpdateAccountSettings](https://linqtotwitter.codeplex.com/wikipage?title=Updating Account Settings) |
+| [account/update_delivery_device](https://dev.twitter.com/docs/api/1.1/post/account/update_delivery_device) | [UpdateDeliveryDevice](https://linqtotwitter.codeplex.com/wikipage?title=Updating a Delivery Device) |
+| [account/update_profile](https://dev.twitter.com/docs/api/1.1/post/account/update_profile) | [UpdateAccountProfile](https://linqtotwitter.codeplex.com/wikipage?title=Updating Profile Information) |
+| [account/update_profile_background_image](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_background_image) | [UpdateAccountBackgroundImage](https://linqtotwitter.codeplex.com/wikipage?title=Updating a Profile Background Image) |
+| [account/update_profile_colors](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_colors) | [UpdateAccountColors](https://linqtotwitter.codeplex.com/wikipage?title=Updating Profile Colors) |
+| [account/update_profile_image](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_image) | [UpdateAccountImage](https://linqtotwitter.codeplex.com/wikipage?title=Updating a Profile Image) |
+| [blocks/list](https://dev.twitter.com/docs/api/1.1/get/blocks/list) | [BlockingType.List](https://linqtotwitter.codeplex.com/wikipage?title=Listing Blocked Users) |
+| [blocks/ids](https://dev.twitter.com/docs/api/1.1/get/blocks/ids) | [BlockingType.Ids](https://linqtotwitter.codeplex.com/wikipage?title=Get Blocked IDs) |
+| [blocks/create](https://dev.twitter.com/docs/api/1.1/post/blocks/create) | [CreateBlock](https://linqtotwitter.codeplex.com/wikipage?title=Blocking a User) |
+| [blocks/destroy](https://dev.twitter.com/docs/api/1.1/post/blocks/destroy) | [DestroyBlock](https://linqtotwitter.codeplex.com/wikipage?title=Unblocking a User) |
+| [users/lookup](https://dev.twitter.com/docs/api/1.1/get/users/lookup) | [UserType.Lookup](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Details) |
+| [users/show](https://dev.twitter.com/docs/api/1.1/get/users/show) | [UserType.Show](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Info) |
+| [users/search](https://dev.twitter.com/docs/api/1.1/get/users/search) | [UserType.Search](https://linqtotwitter.codeplex.com/wikipage?title=Searching for Users) |
+| [users/contributees](https://dev.twitter.com/docs/api/1.1/get/users/contributees) | [UserType.Contributees](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Contributees) |
+| [users/contributors](https://dev.twitter.com/docs/api/1.1/get/users/contributors) | [UserType.Contributors](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Contributors) |
+| [account/remove_profile_banner](https://dev.twitter.com/docs/api/1.1/post/account/remove_profile_banner) | [RemoveProfileBanner](https://linqtotwitter.codeplex.com/wikipage?title=Removing the Profile Banner) |
+| [account/update_profile_banner](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_banner) | [UpdateProfileBanner](https://linqtotwitter.codeplex.com/wikipage?title=Updating the Profile Banner) |
+| [users/profile_banner](https://dev.twitter.com/docs/api/1.1/get/users/profile_banner) | [UserType.BannerSizes](https://linqtotwitter.codeplex.com/wikipage?title=Querying Profile Banner Sizes) |
 
 *Twitter API:* [REST API v1.1](https://developer.twitter.com/en/docs/api-reference-index)
