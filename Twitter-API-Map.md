@@ -27,7 +27,7 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [search/tweets](https://dev.twitter.com/docs/api/1.1/get/statuses/mentions_timeline) | [SearchType.Search](https://linqtotwitter.codeplex.com/wikipage?title=Searching Twitter) |
+| [search/tweets](https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets) | [[Searching Twitter]] |
 
 ##### Streaming
 
@@ -169,9 +169,9 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [trends/place](https://dev.twitter.com/docs/api/1.1/get/trends/place) | [TrendType.Trend](https://linqtotwitter.codeplex.com/wikipage?title=Getting Twitter Trends) |
-| [trends/available](https://dev.twitter.com/docs/api/1.1/get/trends/available) | [TrendType.Available](https://linqtotwitter.codeplex.com/wikipage?title=Retrieving Available Trend Locations) |
-| [trends/closest](https://dev.twitter.com/docs/api/1.1/get/trends/closest) | [TrendType.Closest](https://linqtotwitter.codeplex.com/wikipage?title=Getting Closest Trends) |
+| [trends/place](https://developer.twitter.com/en/docs/trends/trends-for-location/api-reference/get-trends-place) | [[Getting Trend Locations]] |
+| [trends/available](https://developer.twitter.com/en/docs/trends/locations-with-trending-topics/api-reference/get-trends-available) | [[Retrieving Available Trend Locations]] |
+| [trends/closest](https://developer.twitter.com/en/docs/trends/locations-with-trending-topics/api-reference/get-trends-closest) | [[Getting Closest Trends]] |
 
 ##### Spam Reporting
 
