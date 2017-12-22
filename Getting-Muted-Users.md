@@ -27,4 +27,4 @@ Retrieve a list of muted user entities.
             user => Console.WriteLine(user.ScreenNameResponse));
 ```
 
-*Twitter API:* [mutes/users/list](https://dev.twitter.com/rest/reference/get/mutes/users/list)
+*Twitter API:* [mutes/users/list](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/get-mutes-users-list)
