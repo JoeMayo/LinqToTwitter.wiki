@@ -48,4 +48,4 @@ Gets IDs of people being followed by the user.
             }
 ```
 
-*Twitter API:* [friends/ids](https://dev.twitter.com/docs/api/1.1/get/friends/ids)
+*Twitter API:* [friends/ids](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-friends-ids)
