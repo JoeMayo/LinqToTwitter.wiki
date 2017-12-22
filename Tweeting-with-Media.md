@@ -5,88 +5,70 @@ Sends a status update with attached media.
 ##### Signature:
 
 ```c#
-public async Task<Status> TweetWithMediaAsync(
-    string status, bool possiblySensitive, byte[] image)
-public async Task<Status> TweetWithMediaAsync(
-    string status, bool possiblySensitive, decimal latitude, 
-    decimal longitude, string placeID, bool displayCoordinates, byte[] image)
+public virtual async Task<Media> UploadMediaAsync(
+    byte[] media, string mediaType, string mediaCategory, 
+    CancellationToken cancelToken = default(CancellationToken));
 
-public async Task<Status> ReplyWithMediaAsync(
-    ulong inReplyToStatusID, string status, bool possiblySensitive, byte[] image)
-public async Task<Status> ReplyWithMediaAsync(
-    ulong inReplyToStatusID, string status, bool possiblySensitive, 
-    decimal latitude, decimal longitude, string placeID, 
-    bool displayCoordinates, byte[] image)
+public virtual async Task<Media> UploadMediaAsync(
+    byte[] media, string mediaType, IEnumerable<ulong> additionalOwners, 
+    string mediaCategory, CancellationToken cancelToken = default(CancellationToken));
 ```
 
 ##### Parameters/Filters:
 
 | Name | Purpose | Type | Required |
 |------|---------|------|----------|
-| displayCoordinates | Display coordinates or not | bool | no |
-| latitude | Status location latitude | decimal | no |
-| longitude | Status location longitude | decimal | no |
-| image | Image bytes | byte[] | yes |
-| placeID | Twitter place ID | string | no |
-| possiblySensitive | Sensitive to audiences or not | bool | no |
-| status | Text of status to send | string | yes |
+| additionalOwners | User IDs of accounts that can used the returned media IDs. | IEnumerable<ulong> | no |
+| media | Media to upload. | byte[] | yes |
+| mediaType | Type of media. e.g. image/jpg, image/png, or video/mp4. | string | yes |
+| mediaCategory | Media category - possible values are tweet_image, tweet_gif, tweet_video, and amplify_video. See this post on the Twitter forums: https://twittercommunity.com/t/media-category-values/64781/6 | string | sometimes |
+| cancelToken | Allows you to cancel async operation | CancellationToken | no |
 
 *Return Type:* [[Status|Status Entity]]
 
-##### v3.0 Example:
+##### v4.x Example:
 
 ```c#
-            string status = 
-                "Testing TweetWithMedia #Linq2Twitter £ " + 
+            string status =
+                "Testing video upload tweet #Linq2Twitter £ " +
                 DateTime.Now.ToString(CultureInfo.InvariantCulture);
-            const bool PossiblySensitive = false;
-            const decimal Latitude = TwitterContext.NoCoordinate; //37.78215m;
-            const decimal Longitude = TwitterContext.NoCoordinate; // -122.40060m;
-            const bool DisplayCoordinates = false;
-            const string PlaceID = null;
-            const string ReplaceThisWithYourImageLocation = 
-                @"..\..\images\200xColor_2.png";
 
-            byte[] imageBytes = 
-                File.ReadAllBytes(ReplaceThisWithYourImageLocation);
+            Media media = await twitterCtx.UploadMediaAsync(File.ReadAllBytes(@"..\..\images\LinqToTwitterMediumTest.mp4"), "video/mp4", "tweet_video");
 
-            Status tweet = await twitterCtx.TweetWithMediaAsync(
-                status, PossiblySensitive, Latitude, Longitude,
-                PlaceID, DisplayCoordinates, imageBytes);
-
-            if (tweet != null)
-                Console.WriteLine(
-                    "Media item sent - Tweet Text: " + tweet.Text);
-```
-
-##### v2.1 Example:
-
-```c#
-            string status = "Testing TweetWithMedia #Linq2Twitter £ " +
-                DateTime.Now.ToString(CultureInfo.InvariantCulture);
-            const bool PossiblySensitive = false;
-            const decimal Latitude = StatusExtensions.NoCoordinate; //37.78215m;
-            const decimal Longitude = StatusExtensions.NoCoordinate; // -122.40060m;
-            const bool DisplayCoordinates = false;
-
-            const string ReplaceThisWithYourImageLocation = @"..\..\images\200xColor_2.png";
-
-            var mediaItems =
-                new List<Media>
+            Media mediaStatusResponse = null;
+            do
+            {
+                if (mediaStatusResponse != null)
                 {
-                    new Media
-                    {
-                        Data = Utilities.GetFileBytes(ReplaceThisWithYourImageLocation),
-                        FileName = "200xColor_2.png",
-                        ContentType = MediaContentType.Png
-                    }
-                };
+                    int checkAfterSeconds = mediaStatusResponse?.ProcessingInfo?.CheckAfterSeconds ?? 0;
+                    Console.WriteLine($"Twitter video testing in progress - waiting {checkAfterSeconds} seconds.");
+                    await Task.Delay(checkAfterSeconds * 1000);
+                }
 
-            Status tweet = twitterCtx.TweetWithMedia(
-                status, PossiblySensitive, Latitude, Longitude, 
-                null, DisplayCoordinates, mediaItems, null);
+                mediaStatusResponse =
+                    await
+                    (from stat in twitterCtx.Media
+                     where stat.Type == MediaType.Status &&
+                           stat.MediaID == media.MediaID
+                     select stat)
+                    .SingleOrDefaultAsync(); 
+            } while (mediaStatusResponse?.ProcessingInfo?.State == MediaProcessingInfo.InProgress);
 
-            Console.WriteLine("Media item sent - Tweet Text: " + tweet.Text);
+            if (mediaStatusResponse?.ProcessingInfo?.State == MediaProcessingInfo.Succeeded)
+            {
+                Status tweet = await twitterCtx.TweetAsync(status, new ulong[] { media.MediaID });
+
+                if (tweet != null)
+                    Console.WriteLine($"Tweet sent: {tweet.Text}");
+            }
+            else
+            {
+                MediaError error = mediaStatusResponse?.ProcessingInfo?.Error;
+
+                if (error != null)
+                    Console.WriteLine($"Request failed - Code: {error.Code}, Name: {error.Name}, Message: {error.Message}");
+            }
+
 ```
 
-*Twitter API:* [statuses/update_with_media](https://dev.twitter.com/docs/api/1.1/post/statuses/update_with_media)
+*Twitter API:* [media/upload](https://developer.twitter.com/en/docs/media/upload-media/api-reference/post-media-upload-init)
