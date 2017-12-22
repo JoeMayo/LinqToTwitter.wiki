@@ -40,4 +40,4 @@ public async Task<Status> DestroyFavoriteAsync(
             Console.WriteLine("User: {0}, Tweet: {1}", status.User.Name, status.Text);
 ```
 
-*Twitter API:* [favorites/destroy](https://dev.twitter.com/docs/api/1.1/post/favorites/destroy)
+*Twitter API:* [favorites/destroy](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-favorites-destroy)
