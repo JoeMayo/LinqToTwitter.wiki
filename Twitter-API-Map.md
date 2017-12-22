@@ -5,10 +5,10 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [statuses/mentions_timeline](https://dev.twitter.com/docs/api/1.1/get/statuses/mentions_timeline) | [StatusType.Mentions](https://linqtotwitter.codeplex.com/wikipage?title=Querying%20the%20Mentions%20Timeline) |
-| [statuses/user_timeline](https://dev.twitter.com/docs/api/1.1/get/statuses/user_timeline) | [StatusType.User](https://linqtotwitter.codeplex.com/wikipage?title=Querying the User Timeline) |
-| [statuses/home_timeline](https://dev.twitter.com/docs/api/1.1/get/statuses/home_timeline) | [StatusType.Home](https://linqtotwitter.codeplex.com/wikipage?title=Querying%20the%20Home%20Timeline) |
-| [statuses/retweets_of_me](https://dev.twitter.com/docs/api/1.1/get/statuses/retweets_of_me) | [StatusType.RetweetsOfMe](https://linqtotwitter.codeplex.com/wikipage?title=Getting Statuses Retweeted About a User) |
+| [statuses/mentions_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-mentions_timeline) | [[Querying the Mentions Timeline]] |
+| [statuses/user_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline) | [[Querying the User Timeline]] |
+| [statuses/home_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-home_timeline) | [[Querying the Home Timeline]] |
+| [statuses/retweets_of_me](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweets_of_me) | [[Getting Statuses Retweeted About a User]] |
 
 ##### Tweets
 
@@ -16,6 +16,7 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 |-------------|-----------------|
 | [statuses/retweets/:id](https://dev.twitter.com/docs/api/1.1/get/statuses/retweets/%3Aid) | [StatusType.Retweets](https://linqtotwitter.codeplex.com/wikipage?title=Getting the Retweets of a Status) |
 | [statuses/show/:id](https://dev.twitter.com/docs/api/1.1/get/statuses/show/%3Aid) | [StatusType.Show](https://linqtotwitter.codeplex.com/wikipage?title=Querying Statuses) |
+| [statuses/lookup](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-lookup) | [[Getting Multiple Tweets]] |
 | [statuses/destroy/:id](https://dev.twitter.com/docs/api/1.1/post/statuses/destroy/%3Aid) | [DestroyStatus](https://linqtotwitter.codeplex.com/wikipage?title=Destroying Statuses) |
 | [statuses/update](https://dev.twitter.com/docs/api/1.1/post/statuses/update) | [UpdateStatus](https://linqtotwitter.codeplex.com/wikipage?title=Updating Statuses) |
 | [statuses/retweet/:id](https://dev.twitter.com/docs/api/1.1/post/statuses/retweet/%3Aid) | [Retweet](https://linqtotwitter.codeplex.com/wikipage?title=Retweeting a Status) |
