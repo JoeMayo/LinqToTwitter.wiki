@@ -49,4 +49,4 @@ if (message != null)
 }
 ```
 
-*Twitter API:* [statuses/destroy/:id](https://dev.twitter.com/docs/api/1.1/post/statuses/destroy/%3Aid)
+*Twitter API:* [statuses/destroy/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-destroy-id)
