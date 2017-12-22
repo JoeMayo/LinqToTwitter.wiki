@@ -49,4 +49,4 @@ Gets User entities for followers.
                     friend.Identifier.UserID, friend.Identifier.ScreenName));
 ```
 
-*Twitter API:* [followers/list](https://dev.twitter.com/docs/api/1.1/get/followers/list)
+*Twitter API:* [followers/list](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-followers-list)
