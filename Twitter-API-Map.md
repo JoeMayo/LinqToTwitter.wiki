@@ -29,27 +29,6 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 |-------------|-----------------|
 | [search/tweets](https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets) | [[Searching Twitter]] |
 
-##### Streaming
-
-| Twitter API | LINQ to Twitter |
-|-------------|-----------------|
-| [statuses/filter](https://dev.twitter.com/docs/api/1.1/get/statuses/filter) | [StreamingType.Filter](https://linqtotwitter.codeplex.com/wikipage?title=Getting Filtered Statuses) |
-| [statuses/sample](https://dev.twitter.com/docs/api/1.1/get/statuses/sample) | [StreamingType.Sample](https://linqtotwitter.codeplex.com/wikipage?title=Getting Status Samples) |
-| [statuses/firehose](https://dev.twitter.com/docs/api/1.1/get/statuses/firehose) | [StreamingType.Firehose](https://linqtotwitter.codeplex.com/wikipage?title=Getting Public Statuses) |
-| [user](https://dev.twitter.com/docs/api/1.1/get/user) | [StreamingType.User](https://linqtotwitter.codeplex.com/wikipage?title=Stream User Messages) |
-| [site](https://dev.twitter.com/docs/api/1.1/get/site) | [StreamingType.Site](https://linqtotwitter.codeplex.com/wikipage?title=Stream Multiple User Messages) |
-
-##### Direct Messages
-
-| Twitter API | LINQ to Twitter |
-|-------------|-----------------|
-| [direct_messages](https://dev.twitter.com/docs/api/1.1/get/direct_messages) | [DirectMessageType.SentTo](https://linqtotwitter.codeplex.com/wikipage?title=Querying Direct Messages Sent to a User) |
-| [direct_messages/sent](https://dev.twitter.com/docs/api/1.1/get/direct_messages/sent) | [DirectMessageType.SentBy](https://linqtotwitter.codeplex.com/wikipage?title=Querying Direct Message Sent by a User) |
-| [direct_messages/show](https://dev.twitter.com/docs/api/1.1/get/direct_messages/show) | [DirectMessageType.Show](https://linqtotwitter.codeplex.com/wikipage?title=Showing Direct Messages) |
-| [direct_messages/destroy](https://dev.twitter.com/docs/api/1.1/post/direct_messages/destroy) | [DestroyDirectMessage](https://linqtotwitter.codeplex.com/wikipage?title=Destroying Direct Messages) |
-| [direct_messages/new](https://dev.twitter.com/docs/api/1.1/post/direct_messages/new) | [NewDirectMessage](https://linqtotwitter.codeplex.com/wikipage?title=Sending Direct Messages) |
-
-
 ##### Direct Message Events
 
 | Twitter API | LINQ to Twitter |
@@ -62,18 +41,18 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [friendships/no_retweets/ids](https://dev.twitter.com/docs/api/1.1/get/friendships/no_retweets/ids) | [FriendshipType.NoRetweetIDs](https://linqtotwitter.codeplex.com/wikipage?title=Showing No Retweet IDs) |
-| [friends/ids](https://dev.twitter.com/docs/api/1.1/get/friends/ids) | [FriendshipType.FriendIDs](https://linqtotwitter.codeplex.com/wikipage?title=Listing Friends) |
-| [followers/ids](https://dev.twitter.com/docs/api/1.1/get/followers/ids) | [FriendshipType.FollowerIDs](https://linqtotwitter.codeplex.com/wikipage?title=Listing Followers) |
-| [friendships/lookup](https://dev.twitter.com/docs/api/1.1/get/friendships/lookup) | [FriendshipType.Lookup](https://linqtotwitter.codeplex.com/wikipage?title=Looking Up Friendships) |
-| [friendships/incoming](https://dev.twitter.com/docs/api/1.1/get/friendships/incoming) | [FriendshipType.Incoming](https://linqtotwitter.codeplex.com/wikipage?title=Showing Incoming Requests) |
-| [friendships/outgoing](https://dev.twitter.com/docs/api/1.1/get/friendships/outgoing) | [FriendshipType.Outgoing](https://linqtotwitter.codeplex.com/wikipage?title=Showing Outgoing Requests) |
-| [friendships/create](https://dev.twitter.com/docs/api/1.1/post/friendships/create) | [CreateFriendship](https://linqtotwitter.codeplex.com/wikipage?title=Creating a Friendship) |
-| [friendships/destroy](https://dev.twitter.com/docs/api/1.1/post/friendships/destroy) | [DestroyFriendship](https://linqtotwitter.codeplex.com/wikipage?title=Destroying a Friendship) |
-| [friendships/update](https://dev.twitter.com/docs/api/1.1/post/friendships/update) | [UpdateFriendshipSettings](https://linqtotwitter.codeplex.com/wikipage?title=Updating Friendship Settings) |
-| [friendships/show](https://dev.twitter.com/docs/api/1.1/get/friendships/show) | [FriendshipType.Show](https://linqtotwitter.codeplex.com/wikipage?title=Showing Friendship Details) |
-| [friends/list](https://dev.twitter.com/docs/api/1.1/get/friends/list) | [FriendshipType.FriendsList](https://linqtotwitter.codeplex.com/wikipage?title=Showing Friends) |
-| [followers/list](https://dev.twitter.com/docs/api/1.1/get/followers/list) | [FriendshipType.FollowersList](https://linqtotwitter.codeplex.com/wikipage?title=Showing Followers) |
+| [friendships/no_retweets/ids](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/post-friendships-create) | [[Showing No Retweet IDs]] |
+| [friends/ids](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-friends-ids) | [[Listing Friends]] |
+| [followers/ids](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-followers-ids) | [[Listing Followers]] |
+| [friendships/lookup](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-friendships-lookup) | [[Looking Up Friendships]] |
+| [friendships/incoming](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-friendships-incoming) | [[Showing Incoming Requests]] |
+| [friendships/outgoing](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-friendships-outgoing) | [[Showing Outgoing Requests]] |
+| [friendships/create](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/post-friendships-create) | [[Creating a Friendship]] |
+| [friendships/destroy](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/post-friendships-destroy) | [[Destroying a Friendship]] |
+| [friendships/update](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/post-friendships-update) | [[Updating Friendship Settings]] |
+| [friendships/show](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-friendships-show) | [[Showing Friendship Details]] |
+| [friends/list](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-friends-list) | [[Showing Friends]] |
+| [followers/list](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-followers-list) | [[Showing Followers]] |
 
 ##### Users
 
@@ -198,4 +177,12 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | [mutes/users/create](https://dev.twitter.com/rest/reference/post/mutes/users/create) | [MuteAsync](https://linqtotwitter.codeplex.com/wikipage?title=Mute%20a%20User&referringTitle=Muting%20Users) |
 | [mutes/users/destroy](https://dev.twitter.com/rest/reference/post/mutes/users/destroy) | [UnMuteAsync](https://linqtotwitter.codeplex.com/wikipage?title=Unmute%20a%20User&referringTitle=Muting%20Users) |
 
-*Twitter API:* [REST API v1.1](https://dev.twitter.com/docs/api/1.1)
+##### Streaming
+
+| Twitter API | LINQ to Twitter |
+|-------------|-----------------|
+| [statuses/filter](https://dev.twitter.com/docs/api/1.1/get/statuses/filter) | [StreamingType.Filter](https://linqtotwitter.codeplex.com/wikipage?title=Getting Filtered Statuses) |
+| [statuses/sample](https://dev.twitter.com/docs/api/1.1/get/statuses/sample) | [StreamingType.Sample](https://linqtotwitter.codeplex.com/wikipage?title=Getting Status Samples) |
+| [statuses/firehose](https://dev.twitter.com/docs/api/1.1/get/statuses/firehose) | [StreamingType.Firehose](https://linqtotwitter.codeplex.com/wikipage?title=Getting Public Statuses) |
+
+*Twitter API:* [REST API v1.1](https://developer.twitter.com/en/docs/api-reference-index)
