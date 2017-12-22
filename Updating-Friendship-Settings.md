@@ -53,4 +53,4 @@ Console.WriteLine("Settings for {0} are: Can Retweet is {1}" +
     friend.SourceRelationship.NotificationsEnabled);
 ```
 
-*Twitter API:* [friendships/update](https://dev.twitter.com/docs/api/1.1/post/friendships/update)
+*Twitter API:* [friendships/update](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/post-friendships-update)
