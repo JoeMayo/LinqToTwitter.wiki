@@ -39,4 +39,4 @@ None
             }
 ```
 
-*Twitter API:* [help/languages](https://dev.twitter.com/docs/api/1/get/help/languages)
+*Twitter API:* [help/languages](https://developer.twitter.com/en/docs/developer-utilities/supported-languages/api-reference/get-help-languages)
