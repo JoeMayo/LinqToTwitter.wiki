@@ -58,4 +58,4 @@ Gets up to 100 retweets of a tweet.
                 });
 ```
 
-*Twitter API:* [statuses/retweets/:id](https://dev.twitter.com/docs/api/1.1/get/statuses/retweets/%3Aid)
+*Twitter API:* [statuses/retweets/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweets-id)
