@@ -101,10 +101,10 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [mutes/users/ids](https://dev.twitter.com/rest/reference/get/mutes/users/ids) | [MuteType.IDs](https://linqtotwitter.codeplex.com/wikipage?title=Getting%20Muted%20IDs&referringTitle=Muting%20Users) |
-| [mutes/users/list](https://dev.twitter.com/rest/reference/get/mutes/users/list) | [MuteType.List](https://linqtotwitter.codeplex.com/wikipage?title=Getting%20Muted%20Users&referringTitle=Muting%20Users) |
-| [mutes/users/create](https://dev.twitter.com/rest/reference/post/mutes/users/create) | [MuteAsync](https://linqtotwitter.codeplex.com/wikipage?title=Mute%20a%20User&referringTitle=Muting%20Users) |
-| [mutes/users/destroy](https://dev.twitter.com/rest/reference/post/mutes/users/destroy) | [UnMuteAsync](https://linqtotwitter.codeplex.com/wikipage?title=Unmute%20a%20User&referringTitle=Muting%20Users) |
+| [mutes/users/ids](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/get-mutes-users-ids) | [[Getting Muted IDs]] |
+| [mutes/users/list](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/get-mutes-users-list) | [[Getting Muted Users]] |
+| [mutes/users/create](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/post-mutes-users-create) | [[Mute a User]] |
+| [mutes/users/destroy](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/post-mutes-users-destroy) | [[Unmute a User]] |
 
 ##### Places & Geo
 
