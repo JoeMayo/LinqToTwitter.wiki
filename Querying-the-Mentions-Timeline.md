@@ -44,4 +44,4 @@ Gets the 20 most recent statuses where the user has been mentioned.  A mention i
                     mention.User.Name, mention.StatusID, mention.Text));
 ```
 
-*Twitter API:* [statuses/mentions_timeline](https://dev.twitter.com/docs/api/1.1/get/statuses/mentions_timeline)
+*Twitter API:* [statuses/mentions_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-mentions_timeline)
