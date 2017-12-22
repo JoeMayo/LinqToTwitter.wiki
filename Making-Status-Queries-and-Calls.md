@@ -26,6 +26,10 @@ Gets up to 100 retweets of a tweet
 
 Gets a specific tweet
 
+#### [[Getting Multiple Tweets]]
+
+Gets a list of tweets
+
 #### [[Destroying Statuses]]
 
 Deletes a tweet
