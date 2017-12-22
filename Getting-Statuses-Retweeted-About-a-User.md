@@ -47,4 +47,4 @@ Gets the 20 most recent retweets about a user.
                 retweet.Retweet.RetweetedUser.Name, retweet.Text));
 ```
 
-*Twitter API:* [statuses/retweets_of_me](https://dev.twitter.com/docs/api/1.1/get/statuses/retweets_of_me)
+*Twitter API:* [statuses/retweets_of_me](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweets_of_me)
