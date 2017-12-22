@@ -54,4 +54,4 @@ Get a list of the last 20 favorites for a user.
             }
 ```
 
-*Twitter API:* [favorites/list](https://dev.twitter.com/docs/api/1.1/get/favorites/list)
+*Twitter API:* [favorites/list](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-favorites-create)
