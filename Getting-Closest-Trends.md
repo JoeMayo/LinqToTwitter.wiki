@@ -49,4 +49,4 @@ Get trends closest to a given latitude and longitude.
                     loc.Name, loc.Country, loc.WoeID));
 ```
 
-*Twitter API:* [trends/closest](https://dev.twitter.com/docs/api/1.1/get/trends/closest)
+*Twitter API:* [trends/closest](https://developer.twitter.com/en/docs/trends/locations-with-trending-topics/api-reference/get-trends-closest)
