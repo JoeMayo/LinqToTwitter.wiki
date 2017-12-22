@@ -110,4 +110,4 @@ public async Task<Status> TweetAsync(
                 tweet.CreatedAt + "\n");
 ```
 
-*Twitter API:* [statuses/update/new](https://dev.twitter.com/docs/api/1.1/post/statuses/update)
+*Twitter API:* [statuses/update](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-update)
