@@ -44,4 +44,4 @@ Console.WriteLine(
     user.Status.Text);
 ```
 
-*Twitter API:* [friendships/create](https://dev.twitter.com/docs/api/1.1/post/friendships/create)
+*Twitter API:* [friendships/create](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/post-friendships-create)
