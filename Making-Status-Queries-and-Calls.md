@@ -46,10 +46,6 @@ Performs a retweet of a tweet
 
 Sends a status update with attached media.
 
-#### [[Uploading And Tweeting Media]]
-
-Tweets multiple images.
-
 #### [[Getting Status oEmbed Information]]
 
 Gets embeddable status information.
