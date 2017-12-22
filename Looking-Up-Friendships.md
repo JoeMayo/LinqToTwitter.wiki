@@ -45,4 +45,4 @@ Look up friendship information.
                 "Relationship to " + rel.ScreenName + " is Following: " + rel.Following + " Followed By: " + rel.FollowedBy));
 ```
 
-*Twitter API:* [friendships/lookup](https://dev.twitter.com/docs/api/1.1/get/friendships/lookup)
+*Twitter API:* [friendships/lookup](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-friendships-lookup)
