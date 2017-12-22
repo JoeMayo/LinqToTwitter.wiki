@@ -41,4 +41,4 @@ Gets up to 100 IDs of users that retweeted a specific tweet.
                 userID => Console.WriteLine("User ID: " + userID));
 ```
 
-*Twitter API:* [statuses/retweeters/ids](https://dev.twitter.com/docs/api/1.1/get/statuses/retweeters/ids)
+*Twitter API:* [statuses/retweeters/ids](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweeters-ids)
