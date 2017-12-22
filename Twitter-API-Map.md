@@ -23,12 +23,6 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | [statuses/oembed](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-oembed) | [[Getting Status oEmbed Information]] |
 | [statuses/retweeters/ids](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweeters-ids) | [[Getting Retweeter IDs]] |
 
-##### Search
-
-| Twitter API | LINQ to Twitter |
-|-------------|-----------------|
-| [search/tweets](https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets) | [[Searching Twitter]] |
-
 ##### Direct Message Events
 
 | Twitter API | LINQ to Twitter |
@@ -66,11 +60,11 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [help/configuration](https://dev.twitter.com/docs/api/1.1/get/help/configuration) | [HelpType.Configuration](https://linqtotwitter.codeplex.com/wikipage?title=Getting Configuration Information) |
-| [help/languages](https://dev.twitter.com/docs/api/1.1/get/help/languages) | [HelpType.Languages](https://linqtotwitter.codeplex.com/wikipage?title=Retrieving Languages) |
-| [help/privacy](https://dev.twitter.com/docs/api/1.1/get/help/privacy) | [HelpType.Privacy](https://linqtotwitter.codeplex.com/wikipage?title=Viewing%20Privacy) |
-| [help/tos](https://dev.twitter.com/docs/api/1.1/get/help/tos) | [HelpType.Tos](https://linqtotwitter.codeplex.com/wikipage?title=Viewing%20TOS) |
-| [application/rate_limit_status](https://dev.twitter.com/docs/api/1.1/get/application/rate_limit_status) | [HelpType.RateLimits](https://linqtotwitter.codeplex.com/wikipage?title=Getting Rate Limits) |
+| [help/configuration](https://developer.twitter.com/en/docs/developer-utilities/configuration/api-reference/get-help-configuration) | [[Getting Configuration Information]] |
+| [help/languages](https://developer.twitter.com/en/docs/developer-utilities/supported-languages/api-reference/get-help-languages) | [[Retrieving Languages]] |
+| [help/privacy](https://developer.twitter.com/en/docs/developer-utilities/privacy-policy/api-reference/get-help-privacy) | [[Viewing Privacy]] |
+| [help/tos](https://developer.twitter.com/en/docs/developer-utilities/terms-of-service/api-reference/get-help-tos) | [[Viewing TOS]] |
+| [application/rate_limit_status](https://developer.twitter.com/en/docs/developer-utilities/rate-limit-status/api-reference/get-application-rate_limit_status) | [[Getting Rate Limits]] |
 
 ##### Lists
 
@@ -103,6 +97,15 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | [media/upload](https://developer.twitter.com/en/docs/media/upload-media/api-reference) | [[Uploading Images and Video]] |
 | [media/metadata/create](https://developer.twitter.com/en/docs/media/upload-media/api-reference/post-media-metadata-create) | [[Adding Alt Text]] |
 
+##### Mutes
+
+| Twitter API | LINQ to Twitter |
+|-------------|-----------------|
+| [mutes/users/ids](https://dev.twitter.com/rest/reference/get/mutes/users/ids) | [MuteType.IDs](https://linqtotwitter.codeplex.com/wikipage?title=Getting%20Muted%20IDs&referringTitle=Muting%20Users) |
+| [mutes/users/list](https://dev.twitter.com/rest/reference/get/mutes/users/list) | [MuteType.List](https://linqtotwitter.codeplex.com/wikipage?title=Getting%20Muted%20Users&referringTitle=Muting%20Users) |
+| [mutes/users/create](https://dev.twitter.com/rest/reference/post/mutes/users/create) | [MuteAsync](https://linqtotwitter.codeplex.com/wikipage?title=Mute%20a%20User&referringTitle=Muting%20Users) |
+| [mutes/users/destroy](https://dev.twitter.com/rest/reference/post/mutes/users/destroy) | [UnMuteAsync](https://linqtotwitter.codeplex.com/wikipage?title=Unmute%20a%20User&referringTitle=Muting%20Users) |
+
 ##### Places & Geo
 
 | Twitter API | LINQ to Twitter |
@@ -121,20 +124,17 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | [saved_searches/create](https://dev.twitter.com/docs/api/1.1/post/saved_searches/create) | [CreateSavedSearch](https://linqtotwitter.codeplex.com/wikipage?title=Creating a Saved Search) |
 | [saved_searches/destroy/:id](https://dev.twitter.com/docs/api/1.1/post/saved_searches/destroy/%3Aid) | [DestroySavedSearch](https://linqtotwitter.codeplex.com/wikipage?title=Destroying a Saved Search) |
 
+##### Search
+
+| Twitter API | LINQ to Twitter |
+|-------------|-----------------|
+| [search/tweets](https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets) | [[Searching Twitter]] |
+
 ##### Spam Reporting
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
 | [users/report_spam](https://dev.twitter.com/docs/api/1.1/post/users/report_spam) | [ReportSpam](https://linqtotwitter.codeplex.com/wikipage?title=Sending a Spam Notification) |
-
-##### Mutes
-
-| Twitter API | LINQ to Twitter |
-|-------------|-----------------|
-| [mutes/users/ids](https://dev.twitter.com/rest/reference/get/mutes/users/ids) | [MuteType.IDs](https://linqtotwitter.codeplex.com/wikipage?title=Getting%20Muted%20IDs&referringTitle=Muting%20Users) |
-| [mutes/users/list](https://dev.twitter.com/rest/reference/get/mutes/users/list) | [MuteType.List](https://linqtotwitter.codeplex.com/wikipage?title=Getting%20Muted%20Users&referringTitle=Muting%20Users) |
-| [mutes/users/create](https://dev.twitter.com/rest/reference/post/mutes/users/create) | [MuteAsync](https://linqtotwitter.codeplex.com/wikipage?title=Mute%20a%20User&referringTitle=Muting%20Users) |
-| [mutes/users/destroy](https://dev.twitter.com/rest/reference/post/mutes/users/destroy) | [UnMuteAsync](https://linqtotwitter.codeplex.com/wikipage?title=Unmute%20a%20User&referringTitle=Muting%20Users) |
 
 ##### Streaming
 
