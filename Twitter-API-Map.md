@@ -140,6 +140,13 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | [lists/members/destroy_all](https://dev.twitter.com/docs/api/1.1/post/lists/members/destroy_all) | [DestroyAllFromList](https://linqtotwitter.codeplex.com/wikipage?title=Deleting Multiple List Members) |
 | [lists/ownerships](https://dev.twitter.com/docs/api/1.1/get/lists/ownerships) | [ListType.Ownerships](https://linqtotwitter.codeplex.com/wikipage?title=Finding Owned Lists) |
 
+##### Media
+
+| Twitter API | LINQ to Twitter |
+|-------------|-----------------|
+| [media/upload](https://developer.twitter.com/en/docs/media/upload-media/api-reference) | [[Uploading Images and Video]] |
+| [media/metadata/create](https://developer.twitter.com/en/docs/media/upload-media/api-reference/post-media-metadata-create) | [[Adding Alt Text]] |
+
 ##### Saved Searches
 
 | Twitter API | LINQ to Twitter |
