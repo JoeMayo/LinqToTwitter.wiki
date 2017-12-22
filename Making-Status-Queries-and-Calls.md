@@ -42,10 +42,6 @@ Creates a new tweet
 
 Performs a retweet of a tweet
 
-#### [[Tweeting with Media]]
-
-Sends a status update with attached media.
-
 #### [[Getting Status oEmbed Information]]
 
 Gets embeddable status information.
