@@ -42,6 +42,10 @@ This method is for testing Twitter connectivity.
 
 Lists allow you to categorize Twitter accounts.
 
+### [[Uploading Media]]
+
+Posting images and video.
+
 ### [[Muting Users]]
 
 Lets a user turn off tweets from another account without unfollowing.
