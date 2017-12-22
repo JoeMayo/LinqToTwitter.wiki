@@ -107,4 +107,4 @@ Gets the 20 most recent statuses for the authorized user (doesn't include user's
                 tweet.User.Name, tweet.Text));
 ```
 
-*Twitter API:* [statuses/user_timeline](https://dev.twitter.com/docs/api/1.1/get/statuses/user_timeline)
+*Twitter API:* [statuses/user_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline)
