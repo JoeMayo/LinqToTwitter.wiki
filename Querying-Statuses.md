@@ -13,24 +13,27 @@ Gets a specific tweet.
 | IncludeMyRetweet | Populates CurrentUserRetweet in response if set to true | bool | no |
 | IncludeEntities | Doesn't include entities when set to false (default: true) | bool | no |
 | TrimUser | Return only user status ID and tweet | bool | no |
+| IncludeAltText | Includes Alt Text on media entities | bool | no |
 
-##### v3.0 Example:
+##### v3.0+ Example:
 
 ```c#
-            ulong tweetID = 263843354817732608;
+            ulong tweetID = 806571633754284032;
 
-            var friendTweets =
+            List<Status> status =
                 await
                 (from tweet in twitterCtx.Status
                  where tweet.Type == StatusType.Show &&
-                       tweet.ID == tweetID
+                       tweet.ID == tweetID &&
+                       tweet.TweetMode == TweetMode.Extended &&
+                       tweet.IncludeAltText == true
                  select tweet)
                 .ToListAsync();
 
-            if (friendTweets != null)
+            if (status != null)
             {
                 Console.WriteLine("\nTweets: \n");
-                friendTweets.ForEach(tweet =>
+                status.ForEach(tweet =>
                 {
                     if (tweet != null && tweet.User != null)
                         Console.WriteLine(
@@ -60,4 +63,4 @@ Gets a specific tweet.
             }
 ```
 
-*Twitter API:* [statuses/show/:id](https://dev.twitter.com/docs/api/1.1/get/statuses/show/%3Aid)
+*Twitter API:* [statuses/show/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-show-id)
