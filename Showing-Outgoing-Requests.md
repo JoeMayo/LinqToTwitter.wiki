@@ -43,4 +43,4 @@ Show IDs of all users for whom the logged in user has requested friendship.
             request.IDInfo.IDs.ForEach(req => Console.WriteLine(req));
 ```
 
-*Twitter API:* [friendships/outgoing](https://dev.twitter.com/docs/api/1.1/get/friendships/outgoing)
+*Twitter API:* [friendships/outgoing](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-friendships-outgoing)
