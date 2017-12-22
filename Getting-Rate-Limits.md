@@ -58,4 +58,4 @@ Provides rate limits for each API endpoint.
             }
 ```
 
-*Twitter API:* [application/rate_limit_status](https://dev.twitter.com/docs/api/1.1/get/application/rate_limit_status)
+*Twitter API:* [application/rate_limit_status](https://developer.twitter.com/en/docs/developer-utilities/rate-limit-status/api-reference/get-application-rate_limit_status)
