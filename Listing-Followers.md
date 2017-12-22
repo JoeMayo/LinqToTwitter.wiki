@@ -45,4 +45,4 @@ Gets IDs of people following the user.
             followers.IDs.ForEach(id => Console.WriteLine("Follower ID: " + id));
 ```
 
-*Twitter API:* [followers/ids](https://dev.twitter.com/docs/api/1.1/get/followers/ids)
+*Twitter API:* [followers/ids](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-followers-idss)
