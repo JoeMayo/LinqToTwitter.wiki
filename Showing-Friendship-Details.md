@@ -56,4 +56,4 @@ Gets details on the relationship between two users.
                 friendship.TargetRelationship.FollowedBy);
 ```
 
-*Twitter API:* [friendships/show](https://dev.twitter.com/docs/api/1.1/get/friendships/show)
+*Twitter API:* [friendships/show](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-friendships-show)
