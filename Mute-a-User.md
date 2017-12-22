@@ -31,4 +31,4 @@ public async Task<User> MuteAsync(
             Console.WriteLine("You muted {0}", mutedUser.ScreenNameResponse);
 ```
 
-*Twitter API:* [mutes/users/create](https://dev.twitter.com/rest/reference/post/mutes/users/create)
+*Twitter API:* [mutes/users/create](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/post-mutes-users-create)
