@@ -1,6 +1,6 @@
-#### Updating Statuses
+#### Retweeting a Status
 
-Tweet or reply to a tweet.
+Retweets a tweet.
 
 ##### Signature:
 
@@ -12,7 +12,8 @@ public async Task<Status> RetweetAsync(ulong tweetID)
 
 | Name | Purpose | Type | Required |
 |------|---------|------|----------|
-| tweetID | ID of user replied to. | ulong | yes | 
+| tweetID | ID of user replied to. | ulong | yes |
+
 *Return Type:* [[Status|Status Entity]]
 
 ##### Example:
@@ -34,4 +35,4 @@ public async Task<Status> RetweetAsync(ulong tweetID)
             }
 ```
 
-*Twitter API:* [statuses/retweet/:id](https://dev.twitter.com/docs/api/1.1/post/statuses/retweet/%3Aid)
+*Twitter API:* [statuses/retweet/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-retweet-id)
