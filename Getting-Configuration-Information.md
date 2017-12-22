@@ -82,4 +82,4 @@ foreach (var photo in cfg.PhotoSizes)
 }
 ```
 
-*Twitter API:* [help/configuration](https://dev.twitter.com/docs/api/1/get/help/configuration)
+*Twitter API:* [help/configuration](https://developer.twitter.com/en/docs/developer-utilities/configuration/api-reference/get-help-configuration)
