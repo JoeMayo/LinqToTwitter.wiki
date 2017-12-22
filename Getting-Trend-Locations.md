@@ -36,4 +36,4 @@ Get trends for a specified place.
             }
 ```
 
-*Twitter API:* [trends/place](https://dev.twitter.com/docs/api/1.1/get/trends/place)
+*Twitter API:* [trends/place](https://developer.twitter.com/en/docs/trends/trends-for-location/api-reference/get-trends-place)
