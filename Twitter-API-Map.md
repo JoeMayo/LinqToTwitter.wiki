@@ -14,14 +14,14 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [statuses/retweets/:id](https://dev.twitter.com/docs/api/1.1/get/statuses/retweets/%3Aid) | [StatusType.Retweets](https://linqtotwitter.codeplex.com/wikipage?title=Getting the Retweets of a Status) |
-| [statuses/show/:id](https://dev.twitter.com/docs/api/1.1/get/statuses/show/%3Aid) | [StatusType.Show](https://linqtotwitter.codeplex.com/wikipage?title=Querying Statuses) |
+| [statuses/retweets/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweets-id) | [[Getting the Retweets of a Status]] |
+| [statuses/show/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-show-id) | [[Querying Statuses]] |
 | [statuses/lookup](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-lookup) | [[Getting Multiple Tweets]] |
-| [statuses/destroy/:id](https://dev.twitter.com/docs/api/1.1/post/statuses/destroy/%3Aid) | [DestroyStatus](https://linqtotwitter.codeplex.com/wikipage?title=Destroying Statuses) |
-| [statuses/update](https://dev.twitter.com/docs/api/1.1/post/statuses/update) | [UpdateStatus](https://linqtotwitter.codeplex.com/wikipage?title=Updating Statuses) |
-| [statuses/retweet/:id](https://dev.twitter.com/docs/api/1.1/post/statuses/retweet/%3Aid) | [Retweet](https://linqtotwitter.codeplex.com/wikipage?title=Retweeting a Status) |
-| [statuses/oembed](https://dev.twitter.com/docs/api/1.1/post/statuses/oembed) | [TweetWithOembed](https://linqtotwitter.codeplex.com/wikipage?title=Getting Status oEmbed Information) |
-| [statuses/retweeters/ids](https://dev.twitter.com/docs/api/1.1/get/statuses/retweeters/ids) | [StatusType.Retweeters](https://linqtotwitter.codeplex.com/wikipage?title=Getting Retweeter IDs) |
+| [statuses/destroy/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-destroy-id) | [[Destroying Statuses]] |
+| [statuses/update](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-update) | [[Updating Statuses]] |
+| [statuses/retweet/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-retweet-id) | [[Retweeting a Status]] |
+| [statuses/oembed](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-oembed) | [[Getting Status oEmbed Information]] |
+| [statuses/retweeters/ids](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweeters-ids) | [[Getting Retweeter IDs]] |
 
 ##### Search
 
