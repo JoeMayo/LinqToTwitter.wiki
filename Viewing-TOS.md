@@ -23,4 +23,4 @@ None
                 Console.WriteLine(helpResult.Policies);
 ```
 
-*Twitter API:* [help/tos](https://dev.twitter.com/docs/api/1.1/get/help/tos)
+*Twitter API:* [help/tos](https://developer.twitter.com/en/docs/developer-utilities/terms-of-service/api-reference/get-help-tos)
