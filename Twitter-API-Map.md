@@ -20,7 +20,6 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | [statuses/destroy/:id](https://dev.twitter.com/docs/api/1.1/post/statuses/destroy/%3Aid) | [DestroyStatus](https://linqtotwitter.codeplex.com/wikipage?title=Destroying Statuses) |
 | [statuses/update](https://dev.twitter.com/docs/api/1.1/post/statuses/update) | [UpdateStatus](https://linqtotwitter.codeplex.com/wikipage?title=Updating Statuses) |
 | [statuses/retweet/:id](https://dev.twitter.com/docs/api/1.1/post/statuses/retweet/%3Aid) | [Retweet](https://linqtotwitter.codeplex.com/wikipage?title=Retweeting a Status) |
-| [statuses/update_with_media](https://dev.twitter.com/docs/api/1.1/post/statuses/update_with_media) | [TweetWithMedia](https://linqtotwitter.codeplex.com/wikipage?title=Tweeting with Media) or [ReplyWithMedia](https://linqtotwitter.codeplex.com/wikipage?title=Replying with Media) |
 | [statuses/oembed](https://dev.twitter.com/docs/api/1.1/post/statuses/oembed) | [TweetWithOembed](https://linqtotwitter.codeplex.com/wikipage?title=Getting Status oEmbed Information) |
 | [statuses/retweeters/ids](https://dev.twitter.com/docs/api/1.1/get/statuses/retweeters/ids) | [StatusType.Retweeters](https://linqtotwitter.codeplex.com/wikipage?title=Getting Retweeter IDs) |
 
