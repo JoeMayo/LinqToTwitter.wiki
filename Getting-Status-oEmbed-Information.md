@@ -50,4 +50,4 @@ Gets embeddable status information.
             Console.WriteLine("Embedded Status Html: " + embeddedStatus.Html);
 ```
 
-*Twitter API:* [statuses/oembed](https://dev.twitter.com/docs/api/1.1/get/statuses/oembed)
+*Twitter API:* [statuses/oembed](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-oembed)
