@@ -47,4 +47,4 @@ The maximum number of tweets/retweets returned is 800.
                 tweet.User.Name, tweet.Text));
 ```
 
-*Twitter API:* [statuses/home_timeline](https://dev.twitter.com/docs/api/1.1/get/statuses/home_timeline)
+*Twitter API:* [statuses/home_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-home_timeline)
