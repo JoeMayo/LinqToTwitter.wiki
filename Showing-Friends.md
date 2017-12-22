@@ -72,4 +72,4 @@ Gets User entities for friends.
             } while (cursor != "0");
 ```
 
-*Twitter API:* [friends/list](https://dev.twitter.com/docs/api/1.1/get/friends/list)
+*Twitter API:* [friends/list](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-friends-list)
