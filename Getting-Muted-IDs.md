@@ -24,4 +24,4 @@ Retrieve a list of muted user IDs.
             muteResponse.IDList.ForEach(id => Console.WriteLine(id));
 ```
 
-*Twitter API:* [mutes/users/ids](https://dev.twitter.com/rest/reference/get/mutes/users/ids)
+*Twitter API:* [mutes/users/ids](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/get-mutes-users-ids)
