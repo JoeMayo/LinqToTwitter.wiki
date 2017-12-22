@@ -40,4 +40,4 @@ public async Task<Status> CreateFavoriteAsync(
                 status.User.Name, status.Text);
 ```
 
-*Twitter API:* [favorites/create](https://dev.twitter.com/docs/api/1.1/post/favorites/create)
+*Twitter API:* [favorites/create](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-favorites-create)
