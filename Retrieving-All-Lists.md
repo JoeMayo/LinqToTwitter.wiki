@@ -49,4 +49,4 @@ Note: Either UserID or ScreenName is required.
             }
 ```
 
-*Twitter API:* [lists/list](https://dev.twitter.com/docs/api/1.1/get/lists/list)
+*Twitter API:* [lists/list](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-list)
