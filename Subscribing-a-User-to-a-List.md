@@ -17,6 +17,7 @@ public async Task<List> SubscribeToListAsync(
 | ownerID | ID of list owner | ulong | only if slug is provided |
 | ownerScreenName | Name of list owner | string | only if slug is provided |
 | slug | Short list name | string | only if listID is empty |
+
 Note: Either listID or slug is required. If you use slug, you must also specify either ownerID or ownerScreenName. 
 
 *Return Type:* [[List|List Entity]]
@@ -43,4 +44,4 @@ List list = twitterCtx.SubscribeToList(null, "test", null,  "Linq2Tweeter");
 Console.WriteLine("List Name: {0}, Description: {1}", list.Name, list.Description);
 ```
 
-*Twitter API:* [lists/subscribers/create](https://dev.twitter.com/docs/api/1.1/post/lists/subscribers/create)
+*Twitter API:* [lists/subscribers/create](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-subscribers-create)
