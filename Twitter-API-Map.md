@@ -119,10 +119,10 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [saved_searches/list](https://dev.twitter.com/docs/api/1.1/get/saved_searches/list) | [SavedSearchType.Searches](https://linqtotwitter.codeplex.com/wikipage?title=Getting a List of Saved Searches) |
-| [saved_searches/show/:id](https://dev.twitter.com/docs/api/1.1/get/saved_searches/show/%3Aid) | [SavedSearchType.Show](https://linqtotwitter.codeplex.com/wikipage?title=Getting Info on a Saved Search) |
-| [saved_searches/create](https://dev.twitter.com/docs/api/1.1/post/saved_searches/create) | [CreateSavedSearch](https://linqtotwitter.codeplex.com/wikipage?title=Creating a Saved Search) |
-| [saved_searches/destroy/:id](https://dev.twitter.com/docs/api/1.1/post/saved_searches/destroy/%3Aid) | [DestroySavedSearch](https://linqtotwitter.codeplex.com/wikipage?title=Destroying a Saved Search) |
+| [saved_searches/list](https://developer.twitter.com/en/docs/api-reference-index) | [[Getting a List of Saved Searches]] |
+| [saved_searches/show/:id](https://developer.twitter.com/en/docs/api-reference-index) | [[Getting Info on a Saved Search]] |
+| [saved_searches/create](https://developer.twitter.com/en/docs/api-reference-index) | [[Creating a Saved Search]] |
+| [saved_searches/destroy/:id](https://developer.twitter.com/en/docs/api-reference-index) | [[Destroying a Saved Search]] |
 
 ##### Search
 
