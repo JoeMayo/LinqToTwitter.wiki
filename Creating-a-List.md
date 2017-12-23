@@ -39,4 +39,4 @@ List list = twitterCtx.CreateList("test", "public", "This is a test");
 Console.WriteLine("List Name: {0}, Description: {1}", list.Name, list.Description);
 ```
 
-*Twitter API:* [lists/create](https://dev.twitter.com/docs/api/1.1/post/lists/create)
+*Twitter API:* [lists/create](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-create)
