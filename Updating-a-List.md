@@ -21,6 +21,7 @@ public async Task<List> UpdateListAsync(
 | ownerID | ID of list owner | ulong | only if ownerScreenName is empty and slug is not empty |
 | ownerScreenName | Name of list owner | string | only if ownerID is empty and slug is not empty |
 | slug | Short list name | string | only if listID is empty, must have ownerID or ownerScreenName |
+
 Note: Either listID or slug is required.  If you use slug, you must also specify either ownerID or ownerScreenName.
 
 *Return Type:* [[List|List Entity]]
@@ -50,4 +51,4 @@ List list = twitterCtx.UpdateList(null, "test", null, "Linq2Tweeter", "public",
 Console.WriteLine("List Name: {0}, Description: {1}", list.Name, list.Description);
 ```
 
-*Twitter API:* [lists/update](https://dev.twitter.com/docs/api/1.1/post/lists/update)
+*Twitter API:* [lists/update](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-update)
