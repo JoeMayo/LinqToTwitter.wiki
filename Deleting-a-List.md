@@ -17,6 +17,7 @@ public async Task<List> DeleteListAsync(
 | ownerID | ID of user who owns list | ulong | only if slug is provided |
 | ownerScreenName | Name of user to who owns list | string | only is slug is provided |
 | slug | Short list name | string | only if listID is empty |
+
 Note: Either listID or slug is required. If you use slug, you must also specify either ownerID or ownerScreenName.
 
 *Return Type:* [[List|List Entity]]
@@ -43,4 +44,4 @@ List list = twitterCtx.DeleteList(null, "test-5", null, "Linq2Tweeter");
 Console.WriteLine("List Name: {0}, Description: {1}", list.Name, list.Description);
 ```
 
-*Twitter API:* [lists/destroy](https://dev.twitter.com/docs/api/1.1/post/lists/destroy)
+*Twitter API:* [lists/destroy](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-destroy)
