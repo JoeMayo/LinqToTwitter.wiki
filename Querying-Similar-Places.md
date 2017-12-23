@@ -35,4 +35,4 @@ Get a list of nearby places with similar names.
                         place.Name, place.Country, place.PlaceType));
 ```
 
-*Twitter API:* [geo/similar_places](https://dev.twitter.com/docs/api/1.1/get/geo/similar_places)
+*Twitter API:* [geo/similar_places](https://developer.twitter.com/en/docs/geo/places-near-location/overview)
