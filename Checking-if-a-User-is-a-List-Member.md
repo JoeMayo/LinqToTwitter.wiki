@@ -17,6 +17,7 @@ Determine if a user is a member of a list.
 | SkipStatus | Exclude status information | bool | no |
 | Slug | Short list name | string | only if ListID is empty |
 | UserID | ID of user to check | ulong | only if ScreenName is empty |
+
 Note: Either UserID or ScreenName is required. Either ListID or Slug is required. If you use Slug, you must also specify either OwnerID or OwnerScreenName. 
 
 ##### v3.0 Example:
@@ -118,4 +119,4 @@ Note: Twitter returns 404 Not Found, which is an exception in .NET, if user is n
             }
 ```
 
-*Twitter API:* [lists/members/show](https://dev.twitter.com/docs/api/1.1/get/lists/members/show)
+*Twitter API:* [lists/members/show](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-subscribers-show)
