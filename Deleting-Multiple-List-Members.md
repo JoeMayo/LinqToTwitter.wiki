@@ -23,6 +23,7 @@ public async Task<List> DeleteMemberRangeFromListAsync(
 | screenName | List owner | string | no |
 | slug | List name | string | yes |
 | userID| ID of user | string | no |
+
 Note: Either userID or screenName is required. Either listID or slug is required. If you use slug, you must also specify either ownerID or ownerScreenName.
 
 *Return Type:* [[List|List Entity]]
@@ -52,4 +53,4 @@ Console.WriteLine("List Name: {0}, Description: {1}",
                   list.Name, list.Description);
 ```
 
-*Twitter API:* [lists/members/destroy_all](https://dev.twitter.com/docs/api/1.1/post/lists/members/destroy_all)
+*Twitter API:* [lists/members/destroy_all](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-members-destroy_all)
