@@ -13,6 +13,7 @@ Get details on a list.
 | OwnerID | ID of user who owns list | ulong | only if Slug is provided |
 | OwnerScreenName | Name of user to who owns list | string | only is Slug is provided |
 | Slug | Short list name | string | only if ListID is empty |
+
 Note: Either ListID or Slug is required. If you use Slug, you must also specify either OwnerID or OwnerScreenName.
 
 ##### v3.0 Example:
@@ -50,4 +51,4 @@ Console.WriteLine("List Name: {0}, Description: {1}, # Users: {2}",
     requestedList.Name, requestedList.Description, requestedList.Users.Count());
 ```
 
-*Twitter API:* [lists/show](https://dev.twitter.com/docs/api/1.1/get/lists/show)
+*Twitter API:* [lists/show](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-show)
