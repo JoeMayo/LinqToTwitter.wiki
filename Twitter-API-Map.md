@@ -70,25 +70,25 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [lists/list](https://dev.twitter.com/docs/api/1.1/get/lists/list) | [ListType.Lists](https://linqtotwitter.codeplex.com/wikipage?title=Getting a List of Favorites) |
-| [lists/statuses](https://dev.twitter.com/docs/api/1.1/get/lists/statuses) | [ListType.Statuses](https://linqtotwitter.codeplex.com/wikipage?title=Reading List Statuses) |
-| [lists/members/destroy](https://dev.twitter.com/docs/api/1.1/post/lists/members/destroy) | [DeleteMemberFromList](https://linqtotwitter.codeplex.com/wikipage?title=Deleting a List Member) |
-| [lists/memberships](https://dev.twitter.com/docs/api/1.1/get/lists/memberships) | [ListType.Memberships](https://linqtotwitter.codeplex.com/wikipage?title=Learn What Lists a User is a Member of) |
-| [lists/subscribers](https://dev.twitter.com/docs/api/1.1/get/lists/subscribers) | [ListType.Subscribers](https://linqtotwitter.codeplex.com/wikipage?title=Learn What Lists a User Subscribes to) |
-| [lists/subscribers/create](https://dev.twitter.com/docs/api/1.1/post/lists/subscribers/create) | [SubscribeToList](https://linqtotwitter.codeplex.com/wikipage?title=Subscribing a User to a List) |
-| [lists/subscribers/show](https://dev.twitter.com/docs/api/1.1/get/lists/subscribers/show) | [ListType.IsMember](https://linqtotwitter.codeplex.com/wikipage?title=Checking if a User is a List Member) |
-| [lists/subscribers/destroy](https://dev.twitter.com/docs/api/1.1/post/lists/subscribers/destroy) | [UnsubscribeFromList](https://linqtotwitter.codeplex.com/wikipage?title=Deleting a List Subscription) |
-| [lists/members/create_all](https://dev.twitter.com/docs/api/1.1/post/lists/members/create_all) | [AddMemberRangeToList](https://linqtotwitter.codeplex.com/wikipage?title=Adding Multiple Members to a List) |
-| [lists/members/show](https://dev.twitter.com/docs/api/1.1/get/lists/members/show) | [ListType.IsMember](https://linqtotwitter.codeplex.com/wikipage?title=Checking if a User is a List Member) |
-| [lists/members](https://dev.twitter.com/docs/api/1.1/get/lists/members) | [ListType.Members](https://linqtotwitter.codeplex.com/wikipage?title=Getting List Members) |
-| [lists/members/create](https://dev.twitter.com/docs/api/1.1/post/lists/members/create) | [AddMemberToList](https://linqtotwitter.codeplex.com/wikipage?title=Adding a Member to a List) |
-| [lists/destroy](https://dev.twitter.com/docs/api/1.1/post/lists/destroy) | [DeleteList](https://linqtotwitter.codeplex.com/wikipage?title=Deleting a List) |
-| [lists/update](https://dev.twitter.com/docs/api/1.1/post/lists/update) | [UpdateList](https://linqtotwitter.codeplex.com/wikipage?title=Updating a List) |
-| [lists/create](https://dev.twitter.com/docs/api/1.1/post/lists/create) | [CreateList](https://linqtotwitter.codeplex.com/wikipage?title=Creating a List) |
-| [lists/show](https://dev.twitter.com/docs/api/1.1/get/lists/show) | [ListType.Show](https://linqtotwitter.codeplex.com/wikipage?title=Getting Info on a List) |
-| [lists/subscriptions](https://dev.twitter.com/docs/api/1.1/get/lists/subscriptions) | [ListType.Subscriptions](https://linqtotwitter.codeplex.com/wikipage?title=Learn What Lists a User Subscribes to) |
-| [lists/members/destroy_all](https://dev.twitter.com/docs/api/1.1/post/lists/members/destroy_all) | [DestroyAllFromList](https://linqtotwitter.codeplex.com/wikipage?title=Deleting Multiple List Members) |
-| [lists/ownerships](https://dev.twitter.com/docs/api/1.1/get/lists/ownerships) | [ListType.Ownerships](https://linqtotwitter.codeplex.com/wikipage?title=Finding Owned Lists) |
+| [lists/list](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-list) | [[Retrieving All Lists]] |
+| [lists/statuses](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-statuses) | [[Reading List Statuses]] |
+| [lists/members/destroy](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-members-destroy) | [[Deleting a List Member]] |
+| [lists/memberships](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-memberships) | [[Learn what Lists a User is a Member Of]] |
+| [lists/subscribers](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-subscribers) | [[Getting List Subscribers]] |
+| [lists/subscribers/create](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-subscribers-create) | [[Subscribing a User to a List]] |
+| [lists/subscribers/show](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-subscribers-show) | [[Checking if a User Subscribes to a List]] |
+| [lists/subscribers/destroy](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-subscribers-destroy) | [[Deleting a List Subscription]] |
+| [lists/members/create_all](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-members-create_all) | [[Adding Multiple Members to a List]] |
+| [lists/members/show](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-members-show) | [[Checking if a User is a List Member]] |
+| [lists/members](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-members) | [[Getting List Members]] |
+| [lists/members/create](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-members-create) | [[Adding a Member to a List]] |
+| [lists/destroy](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-destroy) | [[Deleting a List]] |
+| [lists/update](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-update) | [[Updating a List]] |
+| [lists/create](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-create) | [[Creating a List]] |
+| [lists/show](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-show) | [[Getting Info on a List]] |
+| [lists/subscriptions](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-subscriptions) | [[Learn What Lists a User Subscribes to]] |
+| [lists/members/destroy_all](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-members-destroy_all) | [[Deleting Multiple List Members]] |
+| [lists/ownerships](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-ownerships) | [[Finding Owned Lists]] |
 
 ##### Media
 
