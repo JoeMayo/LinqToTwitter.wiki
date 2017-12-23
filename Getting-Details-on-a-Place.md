@@ -32,4 +32,4 @@ With a place ID, returned by a Reverse Geocode lookup, you can get more details 
             }
 ```
 
-*Twitter API:* [ geo id place_id](https://dev.twitter.com/docs/api/1.1/get/geo/id/%3Aplace_id)
+*Twitter API:* [geo/id/:place_id ](https://developer.twitter.com/en/docs/geo/place-information/api-reference/get-geo-id-place_id)
