@@ -34,4 +34,4 @@ Lets you provide latitude and longitude to get back location/place information.
                         place.Name, place.Country, place.PlaceType));
 ```
 
-*Twitter API:* [ geo/reverse_geocode](https://dev.twitter.com/docs/api/1.1/get/geo/reverse_geocode)
+*Twitter API:* [geo/reverse_geocode](https://developer.twitter.com/en/docs/geo/places-near-location/api-reference/get-geo-reverse_geocode)
