@@ -119,4 +119,4 @@ Note: Twitter returns 404 Not Found, which is an exception in .NET, if user is n
             }
 ```
 
-*Twitter API:* [lists/members/show](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-subscribers-show)
+*Twitter API:* [lists/members/show](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-members-show)
