@@ -53,4 +53,4 @@ Note: Either UserID or ScreenName is required.
             }
 ```
 
-*Twitter API:* [lists/ownerships](https://dev.twitter.com/docs/api/1.1/get/lists/ownerships)
+*Twitter API:* [lists/ownerships](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-ownerships)
