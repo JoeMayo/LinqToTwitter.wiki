@@ -55,4 +55,4 @@ Note: Either ListID or Slug is required. If you use Slug, you must also specify 
             }
 ```
 
-*Twitter API:* [lists/members](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-memberships)
+*Twitter API:* [lists/members](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-members)
