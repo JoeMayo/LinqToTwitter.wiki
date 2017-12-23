@@ -20,6 +20,7 @@ Read tweets from a list.
 | SinceID | Statuses since status ID | ulong | no |
 | Slug | Short list name | string | only if ListID is empty |
 | TrimUser | Truncate all user info from result, except for ID | bool | no |
+
 Note: Either ListID or Slug is required. If you use Slug, you must also specify either OwnerID or OwnerScreenName.
 
 ##### v3.0 Example:
@@ -108,4 +109,4 @@ Note: Either ListID or Slug is required. If you use Slug, you must also specify 
             }
 ```
 
-*Twitter API:* [lists/statuses](https://dev.twitter.com/docs/api/1.1/get/lists/statuses)
+*Twitter API:* [lists/statuses](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-statuses)
