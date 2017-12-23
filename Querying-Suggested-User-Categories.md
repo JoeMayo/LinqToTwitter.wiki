@@ -40,4 +40,4 @@ Get list of categories for suggested users.
                 cat => Console.WriteLine("Category: " + cat.Name));
 ```
 
-*Twitter API:* [users/suggestions](https://dev.twitter.com/docs/api/1.1/get/users/suggestions)
+*Twitter API:* [users/suggestions](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-suggestions)
