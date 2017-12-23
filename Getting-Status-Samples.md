@@ -9,6 +9,7 @@ Return status samples.
 |------|---------|------|----------|
 | Delimited | Tweets are delimited in the stream | string | no |
 | StallWarnings | Whether stall warnings should be delivered | bool | no |
+
 *Return Type:* JSON string.
 
 ##### v3.0 Example:
@@ -57,4 +58,4 @@ Return status samples.
             .SingleOrDefault();
 ```
 
-*Twitter API:* [ statuses/sample](https://dev.twitter.com/docs/api/1.1/get/statuses/sample)
+*Twitter API:* [statuses/sample](https://developer.twitter.com/en/docs/tweets/sample-realtime/overview/GET_statuse_sample)
