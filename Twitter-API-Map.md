@@ -110,10 +110,10 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [geo/id/:place_id](https://dev.twitter.com/docs/api/1.1/get/geo/id/%3Aplace_id) | [GeoType.ID](https://linqtotwitter.codeplex.com/wikipage?title=Getting Details on a Place) |
-| [geo/reverse_geocode/show/:id](https://dev.twitter.com/docs/api/1.1/get/geo/reverse_geocode) | [GeoType.Reverse](https://linqtotwitter.codeplex.com/wikipage?title=Performing Reverse Geocode Lookups) |
-| [geo/search](https://dev.twitter.com/docs/api/1.1/get/geo/search) | [GeoType.Search](https://linqtotwitter.codeplex.com/wikipage?title=Searching for Places) |
-| [geo/similar_places](https://dev.twitter.com/docs/api/1.1/get/geo/similar_places) | [GeoType.SimilarPlaces](https://linqtotwitter.codeplex.com/wikipage?title=Querying Similar Places) |
+| [geo/id/:place_id](https://developer.twitter.com/en/docs/geo/place-information/api-reference/get-geo-id-place_id) | [[Getting Details on a Place]] |
+| [geo/reverse_geocode/show/:id](https://developer.twitter.com/en/docs/geo/places-near-location/api-reference/get-geo-reverse_geocode) | [[Performing Reverse Geocode Lookups]] |
+| [geo/search](https://developer.twitter.com/en/docs/geo/places-near-location/api-reference/get-geo-search) | [[Searching for Places]] |
+| [geo/similar_places](https://developer.twitter.com/en/docs/geo/places-near-location/overview) | [[Querying Similar Places]] |
 
 ##### Saved Searches
 
