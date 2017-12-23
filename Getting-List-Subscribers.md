@@ -18,6 +18,7 @@ Get a list of users who subscribed to a list.
 | SkipStatus | Exclude status information | bool | no |
 | Slug | Short list name | string | only if ListID is empty |
 | UserID | User ID of list owner | ulong | only if ScreenName is empty |
+
 Note: Either UserID or ScreenName is required. Either ListID or Slug is required. If you use Slug, you must also specify either OwnerID or OwnerScreenName. 
 
 ##### v3.0 Example:
@@ -54,4 +55,4 @@ Note: Either UserID or ScreenName is required. Either ListID or Slug is required
             }
 ```
 
-*Twitter API:* [lists/subscribers](https://dev.twitter.com/docs/api/1.1/get/lists/subscribers)
+*Twitter API:* [lists/subscribers](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-subscribers)
