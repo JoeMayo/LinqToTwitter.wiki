@@ -49,4 +49,4 @@ Get list of users in suggested users category.
                 user => Console.WriteLine("User: " + user.Name));
 ```
 
-*Twitter API:* [users/suggestions/:slug](https://dev.twitter.com/docs/api/1.1/get/users/suggestions/%3Aslug)
+*Twitter API:* [users/suggestions/:slug](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-suggestions-slug)
