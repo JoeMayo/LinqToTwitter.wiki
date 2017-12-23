@@ -50,4 +50,4 @@ Note: Either UserID or ScreenName is required.
             }
 ```
 
-*Twitter API:* [lists/subscriptions](https://dev.twitter.com/docs/api/1.1/get/lists/subscriptions)
+*Twitter API:* [lists/subscriptions](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-subscriptions)
