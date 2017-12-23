@@ -20,6 +20,7 @@ public async Task<List> DeleteMemberFromListAsync(
 | screenName | ScreenName of list owner | string | only if userID is empty |
 | slug | Short list name | string | only if listID is empty |
 | userID | User ID of list owner | ulong | only if screenName is empty |
+
 Note: Either userID or screenName is required. Either listID or slug is required. If you use slug, you must also specify either ownerID or ownerScreenName. 
 
 *Return Type:* [[List|List Entity]]
@@ -47,4 +48,4 @@ List list = twitterCtx.DeleteMemberFromList(null, "Linq2Tweeter", null, "test", 
 Console.WriteLine("List Name: {0}, Description: {1}", list.Name, list.Description);
 ```
 
-*Twitter API:* [lists/members/destroy](https://dev.twitter.com/docs/api/1.1/post/lists/members/destroy)
+*Twitter API:* [lists/members/destroy](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-members-destroy)
