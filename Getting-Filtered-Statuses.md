@@ -13,6 +13,7 @@ Return statuses matching given filters.
 | Locations | Get tweets in the comma-separate list of lat/lon | string | no |
 | Track | Comma-separated list of keywords to get tweets for | string | no |
 | StallWarnings | Whether stall warnings should be delivered | bool | no |
+
 *Note:* At least one filter (Follow, Locations, or Track) must be specified.
 
 *Return Type:* JSON string.
@@ -75,4 +76,4 @@ Return statuses matching given filters.
             .SingleOrDefault();
 ```
 
-*Twitter API:* [ statuses/filter](https://dev.twitter.com/docs/api/1.1/post/statuses/filter)
+*Twitter API:* [statuses/filter](https://developer.twitter.com/en/docs/tweets/filter-realtime/overview/statuses-filter)
