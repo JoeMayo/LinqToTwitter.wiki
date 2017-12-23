@@ -50,4 +50,4 @@ Note: Either UserID or ScreenName is required.
             }
 ```
 
-*Twitter API:* [lists/memberships](https://dev.twitter.com/docs/api/1.1/get/lists/memberships)
+*Twitter API:* [lists/memberships](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-memberships)
