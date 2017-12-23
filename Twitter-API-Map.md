@@ -134,7 +134,7 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [users/report_spam](https://dev.twitter.com/docs/api/1.1/post/users/report_spam) | [ReportSpam](https://linqtotwitter.codeplex.com/wikipage?title=Sending a Spam Notification) |
+| [users/report_spam](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/post-users-report_spam) | [[Sending a Spam Notification]] |
 
 ##### Streaming
 
