@@ -40,4 +40,4 @@ Search for places that can be attached to a status update.
             }
 ```
 
-*Twitter API:* [ geo/search](https://dev.twitter.com/docs/api/1.1/get/geo/search)
+*Twitter API:* [geo/search](https://developer.twitter.com/en/docs/geo/places-near-location/api-reference/get-geo-search)
