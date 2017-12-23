@@ -16,6 +16,7 @@ Get a list of members of a list.
 | OwnerScreenName | Name of user to who owns list | string | only if Slug is provided |
 | SkipStatus | Exclude status information | bool | yes |
 | Slug | Short list name | string | yes |
+
 Note: Either ListID or Slug is required. If you use Slug, you must also specify either OwnerID or OwnerScreenName.
 
 ##### v3.0 Example:
@@ -54,4 +55,4 @@ Note: Either ListID or Slug is required. If you use Slug, you must also specify 
             }
 ```
 
-*Twitter API:* [lists/members](https://dev.twitter.com/docs/api/1.1/get/lists/members)
+*Twitter API:* [lists/members](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-memberships)
