@@ -23,6 +23,7 @@ public async Task<List> AddMemberRangeToListAsync(
 | screenNames | Screen names to add | List<string> | only if userID is empty |
 | slug | Short list name | string | only if listID is empty |
 | userIDs | User IDs to add | List<ulong> | only if screenName is empty |
+
 Note: Either userIDs or screenNames is required. Either listID or slug is required. If you use slug, you must also specify either ownerID or ownerScreenName. Maximum users per request is 100; requiring multiple invocations if you need to add more than 100 users.
 
 *Return Type:* [[List|List Entity]]
@@ -63,4 +64,4 @@ foreach (var user in list.Users)
 }
 ```
 
-*Twitter API:* [lists/members/create_all](https://dev.twitter.com/docs/api/1.1/post/lists/members/create_all)
+*Twitter API:* [lists/members/create_all](https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/post-lists-members-create_all)
