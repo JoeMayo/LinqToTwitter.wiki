@@ -60,4 +60,4 @@ Get list of user statuses in a category.
                         tweet.Status.Text));
 ```
 
-*Twitter API:* [users/suggestions/:slug/members](https://dev.twitter.com/docs/api/1.1/get/users/suggestions/%3Aslug/members)
+*Twitter API:* [users/suggestions/:slug/members](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-suggestions-slug-members)
