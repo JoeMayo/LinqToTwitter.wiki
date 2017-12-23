@@ -140,17 +140,16 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [statuses/filter](https://dev.twitter.com/docs/api/1.1/get/statuses/filter) | [StreamingType.Filter](https://linqtotwitter.codeplex.com/wikipage?title=Getting Filtered Statuses) |
-| [statuses/sample](https://dev.twitter.com/docs/api/1.1/get/statuses/sample) | [StreamingType.Sample](https://linqtotwitter.codeplex.com/wikipage?title=Getting Status Samples) |
-| [statuses/firehose](https://dev.twitter.com/docs/api/1.1/get/statuses/firehose) | [StreamingType.Firehose](https://linqtotwitter.codeplex.com/wikipage?title=Getting Public Statuses) |
+| [statuses/filter](https://developer.twitter.com/en/docs/tweets/filter-realtime/overview/statuses-filter) | [[Getting Filtered Statuses]] |
+| [statuses/sample](https://developer.twitter.com/en/docs/tweets/sample-realtime/overview/GET_statuse_sample) | [[Getting Status Samples]] |
 
 ##### Suggested Users
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [users/suggestions/:slug](https://dev.twitter.com/docs/api/1.1/get/users/suggestions/%3Aslug) | [UserType.Category](https://linqtotwitter.codeplex.com/wikipage?title=Querying Suggested Users in a Category) |
-| [users/suggestions](https://dev.twitter.com/docs/api/1.1/get/users/suggestions) | [UserType.Categories](https://linqtotwitter.codeplex.com/wikipage?title=Querying Suggested User Category) |
-| [users/suggestions/:slug/members](https://dev.twitter.com/docs/api/1.1/get/users/suggestions/%3Aslug/members) | [UserType.CategoryStatus](https://linqtotwitter.codeplex.com/wikipage?title=Getting User Statuses in a Category) |
+| [users/suggestions/:slug](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-suggestions-slug) | [[Querying Suggested Users in a Category]] |
+| [users/suggestions](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-suggestions) | [[Querying Suggested User Category]] |
+| [users/suggestions/:slug/members](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-suggestions-slug-members) | [[Getting User Statuses in a Category]] |
 
 ##### Trends
 
