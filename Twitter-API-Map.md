@@ -1,6 +1,27 @@
 #### Twitter API Map
 LINQ to Twitter supports 100% of the Twitter API. This map will help you navigate LINQ to Twitter and the Twitter API.
 
+##### Accounts
+
+| Twitter API | LINQ to Twitter |
+|-------------|-----------------|
+| [account/settings](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/get-account-settings) | [[Showing Account Settings]] |
+| [account/verify_credentials](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/get-account-verify_credentials) | [[Verifying Credentials]] |
+| [account/settings](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/post-account-settings) | [[Updating Account Settings]] |
+| [account/update_profile](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/post-account-update_profile) | [[Updating Profile Information]] |
+| [account/update_profile_background_image](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/post-account-update_profile_background_image) | [[Updating a Profile Background Image]] |
+| [account/update_profile_image](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/post-account-update_profile_image) | [[Updating a Profile Image]] |
+| [account/remove_profile_banner](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/post-account-remove_profile_banner) | [[Removing the Profile Banner]] |
+| [account/update_profile_banner](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/post-account-update_profile_banner) | [[Updating the Profile Banner]] |
+
+##### Blocks
+
+| Twitter API | LINQ to Twitter |
+|-------------|-----------------|
+| [blocks/list](https://dev.twitter.com/docs/api/1.1/get/blocks/list) | [BlockingType.List](https://linqtotwitter.codeplex.com/wikipage?title=Listing Blocked Users) |
+| [blocks/ids](https://dev.twitter.com/docs/api/1.1/get/blocks/ids) | [BlockingType.Ids](https://linqtotwitter.codeplex.com/wikipage?title=Get Blocked IDs) |
+| [blocks/create](https://dev.twitter.com/docs/api/1.1/post/blocks/create) | [CreateBlock](https://linqtotwitter.codeplex.com/wikipage?title=Blocking a User) |
+| [blocks/destroy](https://dev.twitter.com/docs/api/1.1/post/blocks/destroy) | [DestroyBlock](https://linqtotwitter.codeplex.com/wikipage?title=Unblocking a User) |
 ##### Timelines
 
 | Twitter API | LINQ to Twitter |
@@ -163,25 +184,11 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [account/settings](https://dev.twitter.com/docs/api/1.1/get/account/settings) | [AccountType.Settings](https://linqtotwitter.codeplex.com/wikipage?title=Showing Account Settings) |
-| [account/verify_credentials](https://dev.twitter.com/docs/api/1.1/get/account/verify_credentials) | [AccountType.VerifyCredentials](https://linqtotwitter.codeplex.com/wikipage?title=Verifying Credentials) |
-| [account/settings](https://dev.twitter.com/docs/api/1.1/post/account/settings) | [UpdateAccountSettings](https://linqtotwitter.codeplex.com/wikipage?title=Updating Account Settings) |
-| [account/update_delivery_device](https://dev.twitter.com/docs/api/1.1/post/account/update_delivery_device) | [UpdateDeliveryDevice](https://linqtotwitter.codeplex.com/wikipage?title=Updating a Delivery Device) |
-| [account/update_profile](https://dev.twitter.com/docs/api/1.1/post/account/update_profile) | [UpdateAccountProfile](https://linqtotwitter.codeplex.com/wikipage?title=Updating Profile Information) |
-| [account/update_profile_background_image](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_background_image) | [UpdateAccountBackgroundImage](https://linqtotwitter.codeplex.com/wikipage?title=Updating a Profile Background Image) |
-| [account/update_profile_colors](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_colors) | [UpdateAccountColors](https://linqtotwitter.codeplex.com/wikipage?title=Updating Profile Colors) |
-| [account/update_profile_image](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_image) | [UpdateAccountImage](https://linqtotwitter.codeplex.com/wikipage?title=Updating a Profile Image) |
-| [blocks/list](https://dev.twitter.com/docs/api/1.1/get/blocks/list) | [BlockingType.List](https://linqtotwitter.codeplex.com/wikipage?title=Listing Blocked Users) |
-| [blocks/ids](https://dev.twitter.com/docs/api/1.1/get/blocks/ids) | [BlockingType.Ids](https://linqtotwitter.codeplex.com/wikipage?title=Get Blocked IDs) |
-| [blocks/create](https://dev.twitter.com/docs/api/1.1/post/blocks/create) | [CreateBlock](https://linqtotwitter.codeplex.com/wikipage?title=Blocking a User) |
-| [blocks/destroy](https://dev.twitter.com/docs/api/1.1/post/blocks/destroy) | [DestroyBlock](https://linqtotwitter.codeplex.com/wikipage?title=Unblocking a User) |
 | [users/lookup](https://dev.twitter.com/docs/api/1.1/get/users/lookup) | [UserType.Lookup](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Details) |
 | [users/show](https://dev.twitter.com/docs/api/1.1/get/users/show) | [UserType.Show](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Info) |
 | [users/search](https://dev.twitter.com/docs/api/1.1/get/users/search) | [UserType.Search](https://linqtotwitter.codeplex.com/wikipage?title=Searching for Users) |
 | [users/contributees](https://dev.twitter.com/docs/api/1.1/get/users/contributees) | [UserType.Contributees](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Contributees) |
 | [users/contributors](https://dev.twitter.com/docs/api/1.1/get/users/contributors) | [UserType.Contributors](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Contributors) |
-| [account/remove_profile_banner](https://dev.twitter.com/docs/api/1.1/post/account/remove_profile_banner) | [RemoveProfileBanner](https://linqtotwitter.codeplex.com/wikipage?title=Removing the Profile Banner) |
-| [account/update_profile_banner](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_banner) | [UpdateProfileBanner](https://linqtotwitter.codeplex.com/wikipage?title=Updating the Profile Banner) |
 | [users/profile_banner](https://dev.twitter.com/docs/api/1.1/get/users/profile_banner) | [UserType.BannerSizes](https://linqtotwitter.codeplex.com/wikipage?title=Querying Profile Banner Sizes) |
 
 *Twitter API:* [REST API v1.1](https://developer.twitter.com/en/docs/api-reference-index)
