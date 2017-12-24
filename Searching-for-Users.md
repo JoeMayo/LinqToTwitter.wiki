@@ -43,4 +43,4 @@ Find users with a search query.
             Console.WriteLine("User Name: " + user.Name);
 ```
 
-*Twitter API:* [users/search](https://dev.twitter.com/docs/api/1.1/get/users/search)
+*Twitter API:* [users/search](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-search)
