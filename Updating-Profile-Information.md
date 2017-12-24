@@ -60,4 +60,4 @@ public async Task<User> UpdateAccountProfileAsync(
                 user.Description);
 ```
 
-*Twitter API:* [account/update_profile](https://dev.twitter.com/docs/api/1.1/post/account/update_profile)
+*Twitter API:* [account/update_profile](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/post-account-update_profile)
