@@ -33,3 +33,7 @@ List direct message event information.
 #### [[Sending Direct Message Events]]
 
 Send a new direct message event.
+
+#### [[Deleting Direct Message Events]]
+
+Learning how to delete a direct message event.
