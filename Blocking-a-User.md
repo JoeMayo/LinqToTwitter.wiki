@@ -48,4 +48,4 @@ public async Task<User> CreateBlockAsync(
             Console.WriteLine("User Name: " + user.Name);
 ```
 
-*Twitter API:* [blocks/create](https://dev.twitter.com/docs/api/1.1/post/blocks/create)
+*Twitter API:* [blocks/create](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/post-blocks-create)
