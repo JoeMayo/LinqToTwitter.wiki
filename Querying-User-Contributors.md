@@ -44,4 +44,4 @@ Get list of users that can contribute to the specified user.
                 user => Console.WriteLine("User: " + user.Name));
 ```
 
-*Twitter API:* [users/contributors](https://dev.twitter.com/docs/api/1.1/get/users/contributors)
+*Twitter API:* [users/contributors](https://developer.twitter.com/en/docs/api-reference-index)
