@@ -32,4 +32,4 @@ public async Task<User> RemoveProfileBannerAsync()
             Console.WriteLine("Profile Banner: " + user.ProfileBannerUrl ?? "None");
 ```
 
-*Twitter API:* [account/remove_profile_banner](https://dev.twitter.com/docs/api/1.1/post/account/remove_profile_banner)
+*Twitter API:* [account/remove_profile_banner](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/post-account-remove_profile_banner)
