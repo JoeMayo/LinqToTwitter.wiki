@@ -45,4 +45,4 @@ Find out who a user is blocking.
 
 Note: Get a single Blocks object and query the Users collection.
 
-*Twitter API:* [blocks/blocking](https://dev.twitter.com/docs/api/1.1/get/blocks/list)
+*Twitter API:* [blocks/list](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/get-blocks-list)
