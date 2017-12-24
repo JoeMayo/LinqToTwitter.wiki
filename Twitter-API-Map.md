@@ -148,7 +148,7 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
 | [users/suggestions/:slug](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-suggestions-slug) | [[Querying Suggested Users in a Category]] |
-| [users/suggestions](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-suggestions) | [[Querying Suggested User Category]] |
+| [users/suggestions](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-suggestions) | [[Querying Suggested User Categories]] |
 | [users/suggestions/:slug/members](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-suggestions-slug-members) | [[Getting User Statuses in a Category]] |
 
 ##### Timelines
@@ -185,11 +185,11 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [users/lookup](https://dev.twitter.com/docs/api/1.1/get/users/lookup) | [UserType.Lookup](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Details) |
-| [users/show](https://dev.twitter.com/docs/api/1.1/get/users/show) | [UserType.Show](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Info) |
-| [users/search](https://dev.twitter.com/docs/api/1.1/get/users/search) | [UserType.Search](https://linqtotwitter.codeplex.com/wikipage?title=Searching for Users) |
-| [users/contributees](https://dev.twitter.com/docs/api/1.1/get/users/contributees) | [UserType.Contributees](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Contributees) |
-| [users/contributors](https://dev.twitter.com/docs/api/1.1/get/users/contributors) | [UserType.Contributors](https://linqtotwitter.codeplex.com/wikipage?title=Querying User Contributors) |
-| [users/profile_banner](https://dev.twitter.com/docs/api/1.1/get/users/profile_banner) | [UserType.BannerSizes](https://linqtotwitter.codeplex.com/wikipage?title=Querying Profile Banner Sizes) |
+| [users/lookup](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-lookup) | [[Querying User Details]] |
+| [users/show](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-show) | [[Querying User Info]] |
+| [users/search](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-search) | [[Searching for Users]] |
+| [users/contributees](https://developer.twitter.com/en/docs/api-reference-index) | [[Querying User Contributees]] |
+| [users/contributors](https://developer.twitter.com/en/docs/api-reference-index) | [[Querying User Contributors]] |
+| [users/profile_banner](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/get-users-profile_banner) | [[Querying Profile Banner Sizes]] |
 
 *Twitter API:* [REST API v1.1](https://developer.twitter.com/en/docs/api-reference-index)
