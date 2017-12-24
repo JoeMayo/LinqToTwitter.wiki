@@ -53,4 +53,4 @@ var user = twitterCtx.UpdateAccountBackgroundImage(@"..\..\image\200xColor_2.png
 Console.WriteLine("User Image: " + user.ProfileBackgroundImageUrl);
 ```
 
-*Twitter API:* [account/update_profile_background_image](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_background_image)
+*Twitter API:* [account/update_profile_background_image](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/post-account-update_profile_background_image)
