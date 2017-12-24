@@ -52,4 +52,4 @@ Console.WriteLine(
     sleep.Enabled, sleep.StartHour, sleep.EndHour);
 ```
 
-*Twitter API:* [account/settings](https://dev.twitter.com/docs/api/1.1/post/account/settings)
+*Twitter API:* [account/settings](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/post-account-settings)
