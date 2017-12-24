@@ -46,4 +46,4 @@ Get list allowable sizes for profile banners.
                     size.Label, size.Width, size.Height, size.Url));
 ```
 
-*Twitter API:* [users/profile_banner](https://dev.twitter.com/docs/api/1.1/get/users/profile_banner)
+*Twitter API:* [users/profile_banner](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/get-users-profile_banner)
