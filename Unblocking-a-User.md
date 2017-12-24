@@ -47,4 +47,4 @@ public async Task<User> DestroyBlockAsync(
             Console.WriteLine("User Name: " + user.Name);
 ```
 
-*Twitter API:* [blocks/destroy](https://dev.twitter.com/docs/api/1.1/post/blocks/destroy)
+*Twitter API:* [blocks/destroy](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/post-blocks-destroy)
