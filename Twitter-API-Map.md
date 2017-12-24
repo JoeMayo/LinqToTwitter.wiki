@@ -18,31 +18,10 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 
 | Twitter API | LINQ to Twitter |
 |-------------|-----------------|
-| [blocks/list](https://dev.twitter.com/docs/api/1.1/get/blocks/list) | [BlockingType.List](https://linqtotwitter.codeplex.com/wikipage?title=Listing Blocked Users) |
-| [blocks/ids](https://dev.twitter.com/docs/api/1.1/get/blocks/ids) | [BlockingType.Ids](https://linqtotwitter.codeplex.com/wikipage?title=Get Blocked IDs) |
-| [blocks/create](https://dev.twitter.com/docs/api/1.1/post/blocks/create) | [CreateBlock](https://linqtotwitter.codeplex.com/wikipage?title=Blocking a User) |
-| [blocks/destroy](https://dev.twitter.com/docs/api/1.1/post/blocks/destroy) | [DestroyBlock](https://linqtotwitter.codeplex.com/wikipage?title=Unblocking a User) |
-##### Timelines
-
-| Twitter API | LINQ to Twitter |
-|-------------|-----------------|
-| [statuses/mentions_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-mentions_timeline) | [[Querying the Mentions Timeline]] |
-| [statuses/user_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline) | [[Querying the User Timeline]] |
-| [statuses/home_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-home_timeline) | [[Querying the Home Timeline]] |
-| [statuses/retweets_of_me](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweets_of_me) | [[Getting Statuses Retweeted About a User]] |
-
-##### Tweets
-
-| Twitter API | LINQ to Twitter |
-|-------------|-----------------|
-| [statuses/retweets/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweets-id) | [[Getting the Retweets of a Status]] |
-| [statuses/show/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-show-id) | [[Querying Statuses]] |
-| [statuses/lookup](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-lookup) | [[Getting Multiple Tweets]] |
-| [statuses/destroy/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-destroy-id) | [[Destroying Statuses]] |
-| [statuses/update](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-update) | [[Updating Statuses]] |
-| [statuses/retweet/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-retweet-id) | [[Retweeting a Status]] |
-| [statuses/oembed](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-oembed) | [[Getting Status oEmbed Information]] |
-| [statuses/retweeters/ids](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweeters-ids) | [[Getting Retweeter IDs]] |
+| [blocks/list](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/get-blocks-list) | [[Get Blocked Users]] |
+| [blocks/ids](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/get-blocks-ids) | [[Get Blocked IDs]] |
+| [blocks/create](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/post-blocks-create) | [[Blocking a User]] |
+| [blocks/destroy](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/post-blocks-destroy) | [[Unblocking a User]] |
 
 ##### Direct Message Events
 
@@ -172,6 +151,15 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | [users/suggestions](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-suggestions) | [[Querying Suggested User Category]] |
 | [users/suggestions/:slug/members](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-suggestions-slug-members) | [[Getting User Statuses in a Category]] |
 
+##### Timelines
+
+| Twitter API | LINQ to Twitter |
+|-------------|-----------------|
+| [statuses/mentions_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-mentions_timeline) | [[Querying the Mentions Timeline]] |
+| [statuses/user_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline) | [[Querying the User Timeline]] |
+| [statuses/home_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-home_timeline) | [[Querying the Home Timeline]] |
+| [statuses/retweets_of_me](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweets_of_me) | [[Getting Statuses Retweeted About a User]] |
+
 ##### Trends
 
 | Twitter API | LINQ to Twitter |
@@ -179,6 +167,19 @@ LINQ to Twitter supports 100% of the Twitter API. This map will help you navigat
 | [trends/place](https://developer.twitter.com/en/docs/trends/trends-for-location/api-reference/get-trends-place) | [[Getting Trend Locations]] |
 | [trends/available](https://developer.twitter.com/en/docs/trends/locations-with-trending-topics/api-reference/get-trends-available) | [[Retrieving Available Trend Locations]] |
 | [trends/closest](https://developer.twitter.com/en/docs/trends/locations-with-trending-topics/api-reference/get-trends-closest) | [[Getting Closest Trends]] |
+
+##### Tweets
+
+| Twitter API | LINQ to Twitter |
+|-------------|-----------------|
+| [statuses/retweets/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweets-id) | [[Getting the Retweets of a Status]] |
+| [statuses/show/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-show-id) | [[Querying Statuses]] |
+| [statuses/lookup](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-lookup) | [[Getting Multiple Tweets]] |
+| [statuses/destroy/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-destroy-id) | [[Destroying Statuses]] |
+| [statuses/update](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-update) | [[Updating Statuses]] |
+| [statuses/retweet/:id](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-retweet-id) | [[Retweeting a Status]] |
+| [statuses/oembed](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-oembed) | [[Getting Status oEmbed Information]] |
+| [statuses/retweeters/ids](https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-retweeters-ids) | [[Getting Retweeter IDs]] |
 
 ##### Users
 
