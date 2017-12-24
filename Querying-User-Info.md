@@ -56,4 +56,4 @@ Show information for a user.
                 "Name: {0}, Last Tweet: {1}\n", name, lastStatus);
 ```
 
-*Twitter API:* [users/show](https://dev.twitter.com/docs/api/1.1/get/users/show)
+*Twitter API:* [users/show](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-show)
