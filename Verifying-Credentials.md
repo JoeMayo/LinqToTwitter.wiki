@@ -72,4 +72,4 @@ Check to see that a user's credentials are okay.
 
 Note: Whenever credentials are okay, Twitter returns the user's Account object. Otherwise, Twitter returns an HTTP 401, which results in an Exception in .NET.
 
-*Twitter API:* [account/verify_credentials](https://dev.twitter.com/docs/api/1.1/get/account/verify_credentials)
+*Twitter API:* [account/verify_credentials](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/get-account-verify_credentials)
