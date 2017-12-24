@@ -37,7 +37,3 @@ Update the user's profile banner image
 #### [[Removing the Profile Banner]]
 
 Delete the user's profile banner image
-
-#### [[Updating a Delivery Device]]
-
-Update a user's delivery device
