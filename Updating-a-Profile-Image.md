@@ -46,5 +46,4 @@ public async Task<User> UpdateAccountImageAsync(
             Console.WriteLine("User Image: " + user.ProfileImageUrl);
 ```
 
-*Twitter API:* [account/update_profile_image](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_image)
-
+*Twitter API:* [account/update_profile_image](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/post-account-update_profile_image)
