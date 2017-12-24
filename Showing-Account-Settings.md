@@ -50,4 +50,4 @@ None
                 accountSettings.SleepTime.Enabled);
 ```
 
-*Twitter API:* [account/settings](https://dev.twitter.com/docs/api/1.1/get/account/settings)
+*Twitter API:* [account/settings](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/get-account-settings)
