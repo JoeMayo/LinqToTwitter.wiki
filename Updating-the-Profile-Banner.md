@@ -48,4 +48,4 @@ public async Task<User> UpdateProfileBannerAsync(
             Console.WriteLine("User Image: " + user.ProfileBannerUrl);
 ```
 
-*Twitter API:* [account/update_profile_banner](https://dev.twitter.com/docs/api/1.1/post/account/update_profile_banner)
+*Twitter API:* [account/update_profile_banner](https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/post-account-update_profile_banner)
