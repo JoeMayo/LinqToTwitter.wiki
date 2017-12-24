@@ -38,4 +38,4 @@ Get a list of IDs of the people a user is blocking
 
 Note: Get a single Blocks object and query the IDs collection.
 
-*Twitter API:* [blocks/ids](https://dev.twitter.com/docs/api/1.1/get/blocks/ids)
+*Twitter API:* [blocks/ids](https://developer.twitter.com/en/docs/accounts-and-users/mute-block-report-users/api-reference/get-blocks-ids)
