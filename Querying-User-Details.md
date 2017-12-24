@@ -44,4 +44,4 @@ Note: Max number of users is 100 per query
             users.ForEach(user => Console.WriteLine("Name: " + user.Name));
 ```
 
-*Twitter API:* [users/lookup](https://dev.twitter.com/docs/api/1.1/get/users/lookup)
+*Twitter API:* [users/lookup](https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-users-lookup)
