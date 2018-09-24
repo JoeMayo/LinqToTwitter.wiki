@@ -1,3 +1,5 @@
+**Note:** This endpoint is deprecated. Please use [Listing Direct Message Events](https://github.com/JoeMayo/LinqToTwitter/wiki/Listing-Direct-Message-Events) instead.
+
 #### Querying Direct Messages Sent by a User
 
 Gets the latest 20 direct messages sent by a user.
