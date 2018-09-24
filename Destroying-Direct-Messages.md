@@ -1,3 +1,5 @@
+**Note:** This endpoint is deprecated. Please use [Deleting Direct Message Events](https://github.com/JoeMayo/LinqToTwitter/wiki/Deleting-Direct-Message-Events) instead.
+
 #### Destroying Direct Messages
 
 Delete a direct message.
