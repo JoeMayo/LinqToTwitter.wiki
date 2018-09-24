@@ -1,3 +1,5 @@
+**Note:** This endpoint is deprecated. Please use [Showing Direct Message Events](https://github.com/JoeMayo/LinqToTwitter/wiki/Showing-Direct-Message-Events) instead.
+
 #### Showing Direct Messages
 
 Show direct message information.
