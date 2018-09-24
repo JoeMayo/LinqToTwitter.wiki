@@ -1,6 +1,6 @@
 #### Listing Direct Message Events
 
-Show direct message events information.
+Show direct message events information. Includes DMs to and from a user.
 
 *Entity:* [[DirectMessageEvents|DirectMessageEvents Entity]]
 *Type:* DirectMessageEventsType.List
