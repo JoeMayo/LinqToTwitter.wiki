@@ -1,3 +1,5 @@
+**Note:** This endpoint is deprecated. Please use [Sending Direct Message Events](https://github.com/JoeMayo/LinqToTwitter/wiki/Sending-Direct-Message-Events) instead.
+
 #### Sending Direct Messages
 
 Send a direct message.
