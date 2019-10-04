@@ -31,7 +31,7 @@ public async Task<User> UpdateAccountProfileAsync(
 ```c#
             var user = await twitterCtx.UpdateAccountProfileAsync(
                 "Joe Mayo",
-                "http://linqtotwitter.codeplex.com",
+                "https://github.com/JoeMayo/LinqToTwitter",
                 "Las Vegas, NV",
                 "Testing the Account Profile Update with LINQ to Twitter.",
                 true,
@@ -48,7 +48,7 @@ public async Task<User> UpdateAccountProfileAsync(
 ```c#
             var user = twitterCtx.UpdateAccountProfile(
                 "LINQ to Tweeter",
-                "http://linqtotwitter.codeplex.com",
+                "https://github.com/JoeMayo/LinqToTwitter",
                 "Anywhere In The World",
                 "Testing the LINQ to Twitter Account Profile Update.");
 
