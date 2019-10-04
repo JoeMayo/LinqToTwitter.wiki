@@ -19,10 +19,7 @@ None
                  select acct)
                 .SingleOrDefaultAsync();
 
-            if (settingsResponse != null && 
-                settingsResponse.Settings != null &&
-                settingsResponse.Settings.TrendLocation != null &&
-                settingsResponse.Settings.SleepTime != null)
+            if (settingsResponse?.Settings?.SleepTime != null)
             {
                 var settings = settingsResponse.Settings;
 
