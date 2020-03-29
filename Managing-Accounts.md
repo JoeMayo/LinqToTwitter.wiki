@@ -18,10 +18,6 @@ Set color scheme for user's profile
 
 Sets user's profile image
 
-#### [[Updating a Profile Background Image]]
-
-Set an image for user's profile background
-
 #### [[Updating Profile Information]]
 
 Set various profile information items
