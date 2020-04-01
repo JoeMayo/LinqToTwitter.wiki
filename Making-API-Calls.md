@@ -58,10 +58,6 @@ You can save searches and reuse them later.
 
 You'll learn how LINQ to Twitter supports search and trends in this section.
 
-### [[Reporting Spam]]
-
-You can report an account as spam with this API
-
 ### [[Making Status Queries and Calls]]
 
 The status queries match both Twitter timeline queries and working with statuses
