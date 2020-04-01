@@ -37,3 +37,7 @@ Get list of categories for suggested users
 #### [[Getting User Statuses in a Category]]
 
 Get list of user statuses in a category
+
+#### [[Reporting Spam]]
+
+Report a user for SPAM
