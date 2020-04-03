@@ -156,6 +156,10 @@ The time zone info entity contains properties about time zone settings
 
 The user entity contains properties about user information
 
+### [[UserEntity Entity]]
+
+This object contains entities for the user profile, including description and url fields
+
 ### [[UserIdentifier Entity]]
 
 The user identifier entity contains properties about a specific user
