@@ -44,6 +44,10 @@ The direct message entity contains properties about direct messages
 
 The direct message events entity contains properties about direct message events
 
+### [[Entities Entity]]
+
+Contains parsed Hashtag, Media, Url, User, and Symbol entities in a tweet
+
 ### [[Favorites Entity]]
 
 The favorites entity contains properties about favorites
