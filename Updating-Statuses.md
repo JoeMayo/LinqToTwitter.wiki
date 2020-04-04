@@ -49,6 +49,7 @@ public async Task<Status> TweetAsync(
 | longitude | Logitude location coordinate. | decimal | no | 
 | placeID | ID of place (can be obtained via reverse geo lookup (Geo.Reverse in LINQ to Twitter). | string | no | 
 | status | Text for new tweet. Must be 280 characters or less in length. | string | yes | 
+| tweetMode | Set to TweetMode.Extended for 280 characters returned in Status.FullText. | TweetMode | no |
 
 **Return Type:** [[Status|Status Entity]]
 
