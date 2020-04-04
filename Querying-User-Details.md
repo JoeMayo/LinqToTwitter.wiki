@@ -12,6 +12,7 @@ Look up details on specified users. Returns up to 100 users.
 | IncludeEntities | Include Twitter entities | bool | no |
 | ScreenNameList | Comma-separated list of user ScreenNames | string | only if UserID is empty |
 | UserIDList | Comma-separated list of user IDs | string | only if ScreenName is empty |
+| tweetMode | Set to TweetMode.Extended for 280 characters returned in Status.FullText. | TweetMode | no |
 
 Note: Max number of users is 100 per query
 
