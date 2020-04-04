@@ -12,6 +12,7 @@ Show information for a user.
 | IncludeEntities | Include Twitter entities | bool | no |
 | ScreenName | Screen name of user | string | only if UserID is empty |
 | UserID | ID of user | ulong | only if ScreenName is empty |
+| tweetMode | Set to TweetMode.Extended for 280 characters returned in Status.FullText. | TweetMode | no |
 
 ##### v3.0 Example:
 
