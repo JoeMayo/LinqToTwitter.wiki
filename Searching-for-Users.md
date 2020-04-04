@@ -13,6 +13,7 @@ Find users with a search query.
 | IncludeEntities | Include Twitter entities | bool | no |
 | Page | Page to return; defaults to 1 | int | no |
 | Query | Search query | string | yes |
+| tweetMode | Set to TweetMode.Extended for 280 characters returned in Status.FullText. | TweetMode | no |
 
 ##### v3.0 Example:
 
