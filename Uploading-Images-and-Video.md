@@ -26,6 +26,10 @@ public virtual async Task<Media> UploadMediaAsync(
 
 *Return Type:* [[Status|Status Entity]]
 
+Note: The response you receive differs between images and videos. If uploading videos, the code below works well. However, if uploading images, you shouldn't iterate, waiting for processed status because that happens immediately. See this issue for more info:
+
+* [Cannot upload image, Sorry, that page does not exist](https://github.com/JoeMayo/LinqToTwitter/issues/180#issuecomment-618185664)
+
 ##### v4.x Example:
 
 ```c#
