@@ -1,22 +1,9 @@
-The following sections provide information on how to use LINQ to Twitter in your applications.
+There are currently two supported versions of LINQ to Twitter:
 
-*Note:* The best place to obtain support for LINQ to Twitter is to use [Stack Overflow](http://stackoverflow.com/) with the _linqtotwitter_ or _linq2twitter_ tags.
+## [[LINQ to Twitter v5.x]]
+At the current time, this is the most complete version available and you can find it on [NuGet](https://www.nuget.org/packages/linqtotwitter).
 
-## [[LINQ to Twitter FAQ]]
+## [[LINQ to Twitter v6.0]]
+This is the newest version and is in Beta. You can watch this site or follow [@Linq2Twitr](https://twitter.com/Linq2Twitr) for the most frequent news or [@JoeMayo](https://twitter.com/JoeMayo) for highlights.
 
-Frequently asked questions.
-
-## [[Programming the Twitter API]]
-
-Some introductory information on programming Twitter.
-
-## [[Making API Calls]]
-
-This is the main API section, where the technical descriptions of objects, methods, and other features of LINQ to Twitter are covered.
-
-## [[Securing Your Applications]]
-As a Web API, security is very important with LINQ to Twitter and this section explains parts of the API that are available to build secure applications using LINQ to Twitter.
-
-## [[Error Handling]]
-
-You'll might encounter errors when working with the Twitter API. This section attempts to help you debug and figure out what the problem could be.
+The reason there are two versions of documentation is because LINQ to Twitter v6.0 will be different and evolve separately. The LINQ to Twitter v5.x documentation includes samples of earlier (unsupported) versions of LINQ to Twitter too, which you can find in the source code.
