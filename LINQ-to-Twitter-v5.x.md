@@ -1,20 +1,79 @@
-The following sections provide information on how to use LINQ to Twitter in your applications.
+## Twitter API v1.1
 
-## [[LINQ to Twitter FAQ]]
+This page has all of the API endpoints for the Twitter API v1.1. Eventually, the Twitter API team will deprecate these and move them to Twitter API v2.0. To see the latest Twitter API v2.0 endpoints, visit [[LINQ to Twitter v6.0]].
 
-Frequently asked questions.
+### [[LINQ to Twitter Entities]]
 
-## [[Programming the Twitter API]]
+This section lists the entities returned by LINQ to Twitter. The Twitter API returns JSON that LINQ to Twitter packages up into entities. These entities contain return properties.
 
-Some introductory information on programming Twitter.
+### [[Twitter API Map]]
 
-## [[Making API Calls]]
+LINQ to Twitter supports 100% of the Twitter API. This map will help you navigate LINQ to Twitter and the Twitter API.
 
-This is the main API section, where the technical descriptions of objects, methods, and other features of LINQ to Twitter are covered.
+### [[Managing Accounts]]
 
-## [[Securing Your Applications]]
-As a Web API, security is very important with LINQ to Twitter and this section explains parts of the API that are available to build secure applications using LINQ to Twitter.
+The account API's allow you to manage your Twitter account
 
-## [[Error Handling]]
+### [[Blocking Users]]
 
-You'll might encounter errors when working with the Twitter API. This section attempts to help you debug and figure out what the problem could be.
+This section shows you how to block users that you don't want to see your status.
+
+### [[Working with Direct Messages]]
+
+This section shows you how to send private messages between you and others
+
+### [[Querying Favorites]]
+
+Twitter lets you manage favorites, which is supported here too.
+
+### [[Handling Friendships]]
+
+This section explains how to work with friendships
+
+### [[Getting Geographical Information]]
+
+You can obtain info on places associated with geographical information
+
+### [[Using Help Methods]]
+
+This method is for testing Twitter connectivity.
+
+### [[Managing Lists]]
+
+Lists allow you to categorize Twitter accounts.
+
+### [[Uploading Media]]
+
+Posting images and video.
+
+### [[Muting Users]]
+
+Lets a user turn off tweets from another account without unfollowing.
+
+### [[Managing Saved Searches]]
+
+You can save searches and reuse them later.
+
+### [[Performing Searches and Finding Trends]]
+
+You'll learn how LINQ to Twitter supports search and trends in this section.
+
+### [[Making Status Queries and Calls]]
+
+The status queries match both Twitter timeline queries and working with statuses
+
+### [[Getting User Information]]
+
+You can get information on users, their friends, and their followers
+
+### [[Streaming Twitter Content]]
+
+Stream Twitter content
+
+### [[Safety Hatch]]
+
+If something isn't quite right or available, you still have a work around.
+
+### [[Querying Vine]]
+
+Get information from Twitter's Vine service.
