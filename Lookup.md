@@ -16,7 +16,7 @@ Get information on one or more tweets.
 | PlaceFields | Comma-separated list of fields to return in the place object | string (PlaceField) | no |
 | PollFields | Comma-separated list of fields to return in the poll object | string (PollField) | no |
 | TweetFields | Comma-separated list of fields to return in the Tweet object | string (TweetField) | no |
-| UserField | Comma-separated list of fields to return in the User object | string (UserField) | no |
+| UserFields | Comma-separated list of fields to return in the User object | string (UserField) | no |
 
 ```c#
 const string TweetID = "1305895383260782593";
