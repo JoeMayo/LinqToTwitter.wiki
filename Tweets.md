@@ -6,9 +6,9 @@ Queries for anything you can do with a Tweet such as Lookup, Searches, and Strea
 
 Get information on one or more tweets.
 
-### Recent Search
+### [[Recent Search]]
 
-Search for tweets that occurred within the last week. Coming soon...
+Search for tweets that occurred within the last week.
 
 ### Filtered Stream
 
