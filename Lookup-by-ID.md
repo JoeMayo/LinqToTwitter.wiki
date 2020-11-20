@@ -1,6 +1,7 @@
 Search for one or more users by ID.
 
 *Entity:* TwitterUser|TwitterUser Entity
+
 *Type:* UserType.IdLookup
 
 ##### Parameters/Filters:
