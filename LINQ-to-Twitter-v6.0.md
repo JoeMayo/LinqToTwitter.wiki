@@ -10,6 +10,6 @@ Infomation for Data Dictionary, Fields, Expansions, Tweet Annotations, Metrics, 
 
 Queries for anything you can do with a Tweet such as Lookup, Searches, and Streams.
 
-### Users
+### [[Users]]
 
-Anything you need for looking up users, their accounts, and profile details. Coming soon...
+Anything you need for looking up users, their accounts, and profile details.
