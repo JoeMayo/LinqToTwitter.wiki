@@ -1,3 +1,9 @@
+# Notice
+
+We have a new [LINQ to Twitter Documentation](https://joemayo.github.io/LinqToTwitter/) page, which is where all new updates occur. This Wiki will stay here for a while, but will be removed over time. 
+
+*Deprecated content below:*
+
 Welcome to LINQ to Twitter documentation. Here, you'll find the technical information you'll need to use LINQ to Twitter in your own applications. We have a FAQ, general Twitter API concepts, a Twitter API technical reference, security information, and error handling.
 
 Note: The current version of LINQ to Twitter is v6.0, which tracks .NET 5+ and the Twitter API v2. It also offers Twitter API v1.1 support. Please see [[LINQ to Twitter v5.x]] for Twitter API v1.1 technical endpoint documentation.
@@ -24,3 +30,5 @@ You'll might encounter errors when working with the Twitter API. This section at
 ## To Stay Informed
 
 For the latest information on LINQ to Twitter, you can watch this site or follow [@Linq2Twitr](https://twitter.com/Linq2Twitr) for the most frequent news or [@JoeMayo](https://twitter.com/JoeMayo) for highlights.
+
+*This Wiki won't be maintained. Please visit the new [LINQ to Twitter Documentation](https://joemayo.github.io/LinqToTwitter/) page instead.*
