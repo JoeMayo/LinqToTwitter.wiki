@@ -1,3 +1,9 @@
+# Notice
+
+We have a new [LINQ to Twitter Documentation](https://joemayo.github.io/LinqToTwitter/) page, which is where all new updates occur. This Wiki will stay here for a while, but will be removed over time. 
+
+*Deprecated content below:*
+
 This section explains what Twitter is, how the Twitter API works, and projects the idea of Twitter as a platform.
 
 ### What is Twitter?
