@@ -1,3 +1,9 @@
+# Notice
+
+We have a new [LINQ to Twitter Documentation](https://joemayo.github.io/LinqToTwitter/) page, which is where all new updates occur. This Wiki will stay here for a while, but will be removed over time. 
+
+*Deprecated content below:*
+
 ## Error Handling
 
 In a perfect world, you would build a query with LINQ to Twitter and it would work flawlessly the first time. The reality is that you might encounter errors, especially when you first get started. The nature of these errors can vary and can be confusing and this section attempts to help you find and debug problems.
