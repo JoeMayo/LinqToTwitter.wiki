@@ -1,3 +1,9 @@
+# Notice
+
+We have a new [LINQ to Twitter Documentation](https://joemayo.github.io/LinqToTwitter/) page, which is where all new updates occur. This Wiki will stay here for a while, but will be removed over time. 
+
+*Deprecated content below:*
+
 ## LINQ to Twitter FAQ
 
 ### 1. I get a _401 Unauthorized_ Exception. How to I figure out the problem?
