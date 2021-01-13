@@ -1,3 +1,9 @@
+# Notice
+
+We have a new [LINQ to Twitter Documentation](https://joemayo.github.io/LinqToTwitter/) page, which is where all new updates occur. This Wiki will stay here for a while, but will be removed over time. 
+
+*Deprecated content below:*
+
 ## Securing Your Applications
 
 As a Web API, security is very important with LINQ to Twitter and this section explains parts of the API that are available to build secure applications using LINQ to Twitter.
